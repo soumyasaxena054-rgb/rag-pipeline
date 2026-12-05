@@ -1,406 +1,1138 @@
-"Vegan" redirects here. For notable vegans, see List of vegans. For other uses, see Vegan (disambiguation).
-Not to be confused with Vegetarianism, Plant-based diet, Abolitionism (animal rights), or Vigan.
-Veganism
-Vegan friendly icon
-The symbol widely used to denote a vegan-friendly product
-Pronunciation	Veganism /ˈviːɡənɪzəm/ VEE-gə-niz-əm
-Vegan /ˈviːɡən/ VEE-gən[a]
-Description	Avoiding the use of animal products
-Notable early proponents
-Al-Ma'arri (c. 973 – c. 1057)[b]
-Roger Crab (1621–1680)[6]
-Johann Conrad Beissel (1691–1768)[7]
-James Pierrepont Greaves (1777–1842)[8]
-Lewis Gompertz (c. 1784–1861)[9]
-Amos Bronson Alcott (1799–1888)[10]
-Donald Watson (1910–2005)[11]
-Term coined by	Dorothy Morgan and Donald Watson (November 1944)[3][4]
-Notable vegans	List of vegans
-Notable publications	List of vegan and plant-based media
-Veganism is the practice of abstaining from the use of animal products and the consumption of animal source foods, and an associated philosophy that rejects the commodity status of animals. A person who practices veganism is known as a vegan; the word is also used to describe foods and materials that are compatible with veganism.
+# Veganism: A Comprehensive Guide to Its Philosophy, Nutrition, Health, Environment, and Lifestyle
 
-Ethical veganism excludes all forms of animal use, whether in agriculture for labour or food (e.g., meat, fish and other animal seafood, eggs, honey, and dairy products such as milk or cheese), in clothing and fashion (e.g., leather, wool, fur, and some cosmetics), in entertainment (e.g., rodeos, bullfighting, zoos, circuses, dolphinariums and horse racing), in services (e.g., mounted police, working animals, K9s and animal testing), and in medicine (e.g., bile bear farms, wildlife trade). People who follow a vegan diet for the benefits to the environment, their health, or for religion are regularly also described as vegans.
+**Document Type:** General Knowledge
+**Topic:** Veganism and Plant-Based Living
+**Language:** English
+**Version:** 1.0
 
-Although individuals have been renouncing the consumption of products of animal origin since ancient times, the term "veganism" itself was coined in 1944 by Donald and Dorothy Watson. The aim was to differentiate it from vegetarianism, which rejects the consumption of meat but accepts the consumption of other products of animal origin, such as milk, honey, dairy products, and eggs.
+---
 
-Interest in veganism increased significantly in the 2010s.
+# 1. Introduction to Veganism
 
-Definition
-Distinctions may be made between several categories of veganism. "Ethical veganism" means avoiding using animals, animal products, and animal-tested products for any purpose, when practicable.[12][c] The motivation behind this is concern about animal welfare.[15] Another term is "environmental veganism", which refers to the avoidance of animal products on the grounds that the industrial farming of animals is environmentally damaging and unsustainable.[16] "Dietary veganism", whose practitioners are also known as "strict vegetarians", refrain from consuming meat, eggs, dairy products, and any other animal-derived substances. This can be for religious reasons too.[17][d][21]
+Veganism is a way of living that seeks to minimize the exploitation and suffering of animals as much as reasonably possible. It involves avoiding animal-derived products in food, clothing, cosmetics, entertainment, and other aspects of everyday life.
 
-Since 1988, The UK's Vegan Society gives this definition of veganism:[22]
+The most recognizable aspect of veganism is its dietary approach. A vegan diet excludes meat, poultry, fish, seafood, eggs, dairy products, honey, and other ingredients derived from animals. Instead, it relies on fruits, vegetables, grains, legumes, nuts, seeds, and plant-based alternatives.
 
-Veganism is a philosophy and way of living which seeks to exclude—as far as is possible and practicable—all forms of exploitation of, and cruelty to, animals for food, clothing or any other purpose; and by extension, promotes the development and use of animal-free alternatives for the benefit of animals, humans and the environment. In dietary terms it denotes the practice of dispensing with all products derived wholly or partly from animals.
+However, veganism is broader than dietary choices. It is also a philosophy concerned with animal welfare, environmental sustainability, and ethical consumption.
 
-— The Vegan Society, Definition of veganism
-A 2021 study found this to be the most popular definition amongst vegans from a number of other prominent definitions. It also found that while most vegans ranked diet-only based definitions such as "strict vegetarianism" last, non-vegans picked these far more frequently.[23]
+People adopt veganism for different reasons:
+- Animal welfare and ethical considerations.
+- Environmental protection and climate change concerns.
+- Personal health and nutritional interests.
+- Religious, philosophical, or humanitarian beliefs.
+- Reducing dependence on industrial animal agriculture.
 
-The German Ministry for Consumer Protection approved a definition for food suitable for vegans on 22 April 2016.[24] In 2021, the International Organization for Standardization published standard ISO 23662 on "definitions and technical criteria for foods and food ingredients suitable for vegetarians or vegans and for labelling and claims".[25] However, this was rejected by the Dutch Vegan Association who found the standard inconsistent with their vision.[26]
+Veganism should not be confused with simply eating healthy food. A person can consume a vegan diet consisting largely of highly processed foods, refined carbohydrates, and sugary beverages. Similarly, a well-planned vegan diet can provide most essential nutrients required for good health.
 
-History
-Further information: History of vegetarianism and Vegetarianism and religion
-Early history
-Vegetarianism can be traced back to the Indus Valley civilization in 3300–1300 BCE in the Indian subcontinent,[27][28][29] particularly in northern and western ancient India.[30] Early vegetarians included Indian philosophers such as Parshavnatha, Mahavira, Acharya Kundakunda, Umaswati, Samantabhadra, and Valluvar, as well as the Indian emperors Chandragupta Maurya and Ashoka.[31]
+The nutritional quality of a vegan diet depends on food choices, variety, meal planning, and appropriate supplementation.
 
-One of the earliest known vegans was the Arab poet al-Ma'arri, famous for his poem "I No Longer Steal From Nature". (c. 973 – c. 1057).[32][b][34] Another vegan who predated the term vegan was English philosopher Lewis Gompertz.[35] The Irish farmer Robert Cook (1646–1726) was a vegan who also predated the term; he did not eat any animal products and did not wear wool or leather, on account of his Protestant interpretation of biblical verses.[36]
+# 2. History and Evolution of Veganism
 
-Ancient vegan arguments were based on health, the transmigration of souls, animal welfare, and the view — espoused by Porphyry in De Abstinentia ab Esu Animalium ("On Abstinence from Animal Food", c. 268 – c. 270) — that if humans deserve justice, then so do animals.[37]
+The idea of avoiding animal products has existed in different civilizations for thousands of years.
 
-19th century
-Vegetarianism established itself as a significant movement in 19th-century Britain and the United States.[38] A minority of vegetarians avoided animal food entirely.[39] In 1813, the poet Percy Bysshe Shelley published A Vindication of Natural Diet, advocating "abstinence from animal food and spirituous liquors", and in 1815, William Lambe, a London physician, said that his "water and vegetable diet" could cure anything from tuberculosis to acne.[40] Lambe called animal food a "habitual irritation" and argued that "milk eating and flesh-eating are but branches of a common system and they must stand or fall together".[41] Sylvester Graham's meatless Graham diet—mostly fruit, vegetables, water, and bread made at home with stoneground flour—became popular as a health remedy in the 1830s in the United States.[42] The first known vegan cookbook was Asenath Nicholson's Kitchen Philosophy for Vegetarians, published in 1849.[43]
+Ancient Indian traditions, including Jainism, Buddhism, and certain schools of Hindu philosophy, have historically emphasized non-violence, compassion, and respect for living beings.
 
-Several vegan communities were established around this time. In Massachusetts, Amos Bronson Alcott, father of the novelist Louisa May Alcott, opened the Temple School in 1834 and Fruitlands in 1844,[44][e] and in England, James Pierrepont Greaves founded the Concordium, a vegan community at Alcott House on Ham Common, in 1838.[8][46]
+The Sanskrit concept of Ahimsa refers to non-violence toward living beings. It has influenced dietary practices in India, including vegetarianism and, in some communities, avoidance of root vegetables and other foods.
 
-Early 20th century
-photograph of Gandhi and Salt
-Mahatma Gandhi, London Vegetarian Society, 20 November 1931, with Henry S. Salt on his right[f]
-C. W. Daniel published an early vegan cookbook, Rupert H. Wheldon's No Animal Food: Two Essays and 100 Recipes, in 1910.[48] The consumption of milk and eggs became a battleground over the following decades within the Vegetarian Society. There were regular discussions about it in the Vegetarian Messenger; it appears from the correspondence pages that many opponents of veganism were vegetarians.[48][49]
+Ancient Greek philosophers, including Pythagoras, are associated with arguments against killing animals for food.
 
-During a visit to London in 1931, Mahatma Gandhi—who had joined the Vegetarian Society's executive committee when he lived in London from 1888 to 1891—gave a speech to the Society arguing that it ought to promote a meat-free diet as a matter of morality, not health.[47][50] Lacto-vegetarians acknowledged the ethical consistency of the vegan position but regarded a vegan diet as impracticable and were concerned that it might be an impediment to spreading vegetarianism if vegans found themselves unable to participate in social circles where no non-animal food was available. This became the predominant view of the Vegetarian Society, which in 1935 stated: "The lacto-vegetarians, on the whole, do not defend the practice of consuming the dairy products except on the ground of expediency."[48]
+In modern history, the word vegan was introduced in 1944 by Donald Watson and other members of the Vegan Society in the United Kingdom. It was developed from the beginning and ending of the word vegetarian.
 
-Etymology
-External images
-image icon The Vegan News, first edition, 1944
-image icon Donald Watson, front row, fourth left, 1947[51]
-In August 1944, several members of the Vegetarian Society asked that a section of its newsletter be devoted to non-dairy vegetarianism. When the request was denied, Donald Watson, secretary of the Leicester branch, set up a new quarterly newsletter, The Vegan News, in November 1944.[11] The word vegan was invented by Watson and Dorothy Morgan, a schoolteacher he later married.[3][52] The word is based on "the first three and last two letters of 'vegetarian'" because it marked, in Watson's words, "the beginning and end of vegetarian".[11][53] The Vegan News asked its readers if they could think of anything better than vegan to stand for "non-dairy vegetarian". They suggested allvega, neo-vegetarian, dairyban, vitan, benevore, sanivores, and beaumangeur.[11][54]
+The modern vegan movement expanded considerably during the twentieth and twenty-first centuries.
 
-According to Joanne Stepaniak, the word vegan was first published independently in 1962 by the Oxford Illustrated Dictionary, defined as "a vegetarian who eats no butter, eggs, cheese, or milk".[55]
+Several developments contributed to its popularity:
+- Increased awareness of industrial animal farming.
+- Research into environmental impacts of food production.
+- Growing interest in plant-based nutrition.
+- Development of dairy-free milk and meat alternatives.
+- Availability of vegan products in supermarkets and restaurants.
+- Increased discussion of animal rights and ethical consumption.
 
-Founding of The Vegan Society
-The first edition of The Vegan News attracted more than 100 letters, including from George Bernard Shaw, who resolved to give up eggs and dairy.[49] The Vegan Society held its first meeting in early November at the Attic Club, 144 High Holborn, London. In attendance were Donald Watson, Elsie B. Shrigley, Fay K. Henderson, Alfred Hy Haffenden, Paul Spencer and Bernard Drake, with Mme Pataleewa (Barbara Moore, a Russian-British engineer) observing.[56] Later that month, the Vegan Society published its manifesto which advocated that diet "should exclude flesh, fish, fowl, eggs, honey, and animal's milk, butter, and cheese" and encouraged "the manufacture and use of alternatives to animal commodities."[57] World Vegan Day is held every 1 November to mark the founding of the Society, and the Society considers November World Vegan Month.[58][59]
+Today, veganism is practiced in many countries and is supported by a growing ecosystem of food producers, restaurants, organizations, researchers, and advocacy groups.
 
-photograph of Moore in 1961
-Barbara Moore attended the first meeting of The Vegan Society as an observer.[56]
-The Vegan News changed its name to The Vegan in November 1945, by which time it had 500 subscribers.[60] It published recipes and a "vegan trade list" of animal-free products, such as toothpastes, shoe polishes, stationery and glue.[61] Vegan books appeared, including Vegan Recipes by Fay K. Henderson (1946)[62][63] and Aids to a Vegan Diet for Children by Kathleen V. Mayo (1948).[64][65]
+# 3. Difference Between Veganism and Vegetarianism
 
-The Vegan Society soon made clear that it rejected the use of animals for any purpose, not only in diet. In 1947, Watson wrote: "The vegan renounces it as superstitious that human life depends upon the exploitation of these creatures whose feelings are much the same as our own".[66] From 1948, The Vegan's front page read: "Advocating living without exploitation", and in 1951, the Society published its definition of veganism as "the doctrine that man should live without exploiting animals".[66][67] In 1956, its vice-president, Leslie Cross, founded the Plantmilk Society and in 1965, as Plantmilk Ltd and later Plamil Foods, it began production of one of the first widely distributed soy milks in the Western world.[68]
+Veganism and vegetarianism both avoid eating animal flesh, but they differ in their treatment of animal-derived products.
 
-Spread to the United States
-The first vegan society in the United States was founded in 1948 by Catherine Nimmo and Rubin Abramowitz in California, who distributed Watson's newsletter.[69][70] In 1960, H. Jay Dinshah founded the American Vegan Society (AVS), linking veganism to the concept of ahimsa, "non-harming" in Sanskrit.[70][71][72]
+**Vegetarianism** generally excludes meat, poultry, fish, and seafood but may include dairy products and eggs.
 
-Late 20th century
-In the 1960s and 1970s, a vegetarian food movement emerged as part of the counterculture in the United States that focused on concerns about diet, the environment, and a distrust of food producers, leading to increasing interest in organic gardening.[73][74] One of the most influential vegetarian books of that time was Frances Moore Lappé's 1971 Diet for a Small Planet.[75] It sold more than three million copies and suggested "getting off the top of the food chain".[76]
+**Veganism** excludes all animal-derived foods, including dairy, eggs, honey, gelatin, and other animal ingredients.
 
-The following decades saw research by a group of scientists and doctors in the U.S., including Dean Ornish, Caldwell Esselstyn, Neal D. Barnard, John A. McDougall, Michael Greger, and biochemist T. Colin Campbell, who argued that diets based on animal fat and animal protein, such as the Western pattern diet, were unhealthy.[77] They produced a series of books that recommend vegan or vegetarian diets, including McDougall's The McDougall Plan (1983), John Robbins's Diet for a New America (1987), which associated meat production with environmental damage, and Dr. Dean Ornish's Program for Reversing Heart Disease (1990).[78] In 2003 two major North American dietitians' associations claimed that well-planned vegan diets were suitable for all life stages.[79][80] This was followed by the film Earthlings (2005), Campbell's The China Study (2005), Rory Freedman and Kim Barnouin's Skinny Bitch (2005), Jonathan Safran Foer's Eating Animals (2009), and the film Forks Over Knives (2011).[81]
+Common dietary categories include:
 
-In the 1980s, veganism became associated with punk subculture and ideologies, particularly straight edge hardcore punk in the U.S.[82] and anarcho-punk in the United Kingdom.[83] This association continues into the 21st century, as evidenced by the prominence of vegan punk events such as Fluff Fest in Europe.[84][85]
+1. Lacto-vegetarian: Avoids meat, fish, poultry, and eggs but consumes dairy.
+2. Ovo-vegetarian: Avoids meat, fish, poultry, and dairy but consumes eggs.
+3. Lacto-ovo vegetarian: Avoids meat, fish, and poultry but consumes dairy and eggs.
+4. Pescatarian: Avoids meat and poultry but consumes fish and seafood.
+5. Flexitarian: Primarily follows a plant-based diet but occasionally consumes animal products.
+6. Vegan: Avoids all animal-derived food products.
 
-21st century
-See also: 2010s in food and List of vegans
-The vegan diet became increasingly mainstream in the 2010s,[86][87][88] especially in the latter half.[87][89] The Economist declared 2019 "the year of the vegan".[90] Chain restaurants began marking vegan items on their menus and supermarkets improved their selection of vegan-processed food.[91] Interest in veganism rose significantly in this decade.[92][93]
+A person who eats a plant-based diet may not necessarily identify as vegan because veganism also encompasses non-food lifestyle choices.
 
-The global mock-meat market increased by 18 percent between 2005 and 2010,[94] and in the U.S. by eight percent between 2012 and 2015, to $553 million a year.[95] The Vegetarian Butcher (De Vegetarische Slager), the first known vegetarian butcher shop, selling mock meats, opened in the Netherlands in 2010,[94][96] while America's first vegan butcher, the Herbivorous Butcher, opened in Minneapolis in 2016.[95][97] Since 2017, more than 12,500 chain restaurant locations have begun offering Beyond Meat and Impossible Foods products, including Carl's Jr. outlets offering Beyond Burgers and Burger King outlets serving Impossible Whoppers. Plant-derived meat sales in the U.S. grew 37% between 2017 and 2019.[98]
+# 4. Foods Included in a Vegan Diet
 
-photograph of Patrik Baboumian
-German strongman Patrik Baboumian, who starred in the 2018 documentary The Game Changers to demonstrate that athletes can thrive on a vegan diet
-In 2011, Europe's first vegan supermarkets appeared in Germany: Veganz in Berlin and Vegilicious in Dortmund.[99][100] In 2013, the Oktoberfest in Munich (traditionally a meat-heavy event) offered vegan dishes for the first time in its 200-year history.[101]
+A vegan diet can include a wide variety of foods from different plant-based food groups.
 
-By 2016, 49% of Americans were drinking plant milk, and 91% still drank dairy milk.[102] In the U.K., the plant milk market increased by 155 percent in two years, from 36 million litres (63 million imperial pints) in 2011 to 92 million (162 million imperial pints) in 2013.[103] There was a 185% increase in new vegan products between 2012 and 2016 in the U.K.[89] In 2017, the United States School Nutrition Association found 14% of school districts across the country were serving vegan school meals compared to 11.5% of schools offering vegan lunch in 2016.[104]
+## 4.1 Fruits
 
-In total, as of 2016, the largest share of vegan consumers globally currently reside in Asia Pacific with nine percent of people following a vegan diet.[105] In 2017, veganism rose in popularity in Hong Kong and China, particularly among millennials.[106] China's vegan market was estimated to rise by more than 17% between 2015 and 2020,[106][105] which is expected to be "the fastest growth rate internationally in that period".[106] This exceeds the projected growth in the second and third fastest-growing vegan markets internationally in the same period, the United Arab Emirates (10.6%) and Australia (9.6%), respectively.[105][107]
+Fruits provide vitamins, minerals, antioxidants, water, and dietary fiber.
 
-In 2018, Jacy Reese Anthis's book The End of Animal Farming argued that veganism will completely replace animal-based food by 2100.[108] The book was featured in The Guardian,[109] The New Republic,[110] and Forbes, among other newspapers and magazines.[111]
+Examples include:
+- Apples.
+- Oranges.
+- Papaya.
+- Guava.
+- Watermelon.
+- Pineapple.
+- Grapes.
+- Strawberries.
+- Blueberries.
+- Pomegranate.
+- Kiwi.
+- Pears.
+- Peaches.
 
-The growth of schools serving vegan school meals has increased in recent years with the lunches added by Los Angeles, California in 2018, Portland, Maine in 2019, and New York City in 2022.[112]
+Fruits contain natural sugars, but they also provide fiber and beneficial plant compounds.
 
-In January 2021, 582,538 people from 209 countries and territories signed up for Veganuary, breaking the previous year's record of 400,000.[113] That month, ONA in France became the first vegan restaurant in the country to receive a Michelin star.[114] That year, 79 more vegan restaurants around the world received Michelin stars.[115] At the end of the year, a poll conducted by The Guardian showed that a new high of 36% of the British public were interested in veganism.[116]
+Whole fruits are generally preferable to fruit juices because they retain more dietary fiber.
 
-Prevalence across the globe
-See also: Vegetarianism by country § Demographics
-The prevalence of veganism differs wildly per country and region and a minority everywhere. Vegans account for about 9% of the population in both India and Mexico, and about 2% in many developed Western countries.[117][118]
+## 4.2 Vegetables
 
-The city with the most vegan restaurants per resident in 2021 according to data collected from HappyCow was Chiang Mai (Thailand), followed by Ubud (Bali, Indonesia), Phuket (Thailand), Tel Aviv (Israel), and Lisbon (Portugal).[119]
+Vegetables are important sources of vitamins, minerals, fiber, and phytochemicals.
+
+Examples include:
+- Spinach.
+- Broccoli.
+- Cauliflower.
+- Carrots.
+- Tomatoes.
+- Bell peppers.
+- Cabbage.
+- Bottle gourd.
+- Bitter gourd.
+- Pumpkin.
+- Green beans.
+- Okra.
+- Cucumber.
+- Beetroot.
+- Sweet potatoes.
+
+Dark green vegetables are particularly useful sources of folate, vitamin K, and carotenoids.
+
+However, not all vegetables provide the same nutrients. For example, spinach contains calcium, but much of its calcium is bound to oxalates, which reduce its absorption.
+
+## 4.3 Legumes and Pulses
+
+Legumes are among the most important sources of plant-based protein.
+
+Examples include:
+- Chickpeas.
+- Kidney beans.
+- Black beans.
+- Green gram.
+- Red lentils.
+- Yellow lentils.
+- Black gram.
+- Soybeans.
+- Peas.
+- Split pigeon peas.
+- Moth beans.
+- Horse gram.
+
+Legumes also provide dietary fiber, iron, folate, magnesium, and potassium.
+
+In Indian cuisine, dal, rajma, chole, sprouts, and different varieties of beans can form the foundation of a nutritious vegan diet.
+
+## 4.4 Whole Grains
+
+Whole grains provide carbohydrates, fiber, minerals, and some protein.
+
+Examples include:
+- Brown rice.
+- Oats.
+- Whole wheat.
+- Barley.
+- Quinoa.
+- Millets.
+- Ragi.
+- Jowar.
+- Bajra.
+- Buckwheat.
+
+Whole grains generally contain more fiber and micronutrients than refined grains.
+
+## 4.5 Nuts and Seeds
+
+Nuts and seeds provide healthy fats, protein, minerals, and antioxidants.
+
+Examples include:
+- Almonds.
+- Walnuts.
+- Cashews.
+- Pistachios.
+- Peanuts.
+- Chia seeds.
+- Flaxseeds.
+- Pumpkin seeds.
+- Sunflower seeds.
+- Sesame seeds.
+- Hemp seeds.
+
+Different nuts and seeds provide different nutritional benefits.
+
+For example:
+- Chia seeds contain omega-3 alpha-linolenic acid (ALA).
+- Flaxseeds are rich in ALA and fiber.
+- Pumpkin seeds provide magnesium, zinc, and iron.
+- Sesame seeds provide calcium and healthy fats.
+- Walnuts provide ALA and polyunsaturated fats.
+
+## 4.6 Plant-Based Milk
+
+Plant-based milk is commonly used as an alternative to dairy milk.
+
+Popular varieties include:
+- Soy milk.
+- Almond milk.
+- Oat milk.
+- Coconut milk.
+- Rice milk.
+- Pea milk.
+- Cashew milk.
+
+Fortified plant milks may contain calcium, vitamin D, vitamin B12, and other nutrients.
+
+Unsweetened fortified soy milk is often a useful nutritional alternative to dairy milk because its protein content is generally closer to that of cow's milk than most other plant milks.
+
+Consumers should check product labels because nutritional composition varies significantly between brands.
+
+# 5. Foods and Ingredients Avoided in Veganism
+
+Veganism excludes foods and ingredients obtained from animals.
+
+## 5.1 Meat and Poultry
+
+Examples include:
+- Chicken.
+- Mutton.
+- Beef.
+- Pork.
+- Turkey.
+- Duck.
+- Goat meat.
+
+## 5.2 Fish and Seafood
+
+Examples include:
+- Fish.
+- Prawns.
+- Shrimp.
+- Crab.
+- Lobster.
+- Squid.
+- Oysters.
+- Mussels.
+
+## 5.3 Dairy Products
+
+Dairy products are derived from milk produced by mammals.
+
+Examples include:
+- Cow milk.
+- Buffalo milk.
+- Goat milk.
+- Cheese.
+- Butter.
+- Ghee.
+- Cream.
+- Paneer.
+- Curd.
+- Yogurt.
+- Whey.
+- Casein.
+
+Milk-derived ingredients may also be present in packaged foods, chocolates, biscuits, sauces, and baked products.
+
+## 5.4 Eggs
+
+Vegans avoid eggs from chickens and other birds.
+
+Egg-derived ingredients may appear in:
+- Mayonnaise.
+- Cakes.
+- Cookies.
+- Pasta.
+- Bakery products.
+- Certain sauces.
+
+## 5.5 Honey
+
+Honey is produced by honeybees. Most vegans avoid it because it is an animal-derived product.
+
+Common plant-based alternatives include:
+- Maple syrup.
+- Date syrup.
+- Agave syrup.
+- Sugar.
+- Molasses.
+
+## 5.6 Other Animal-Derived Ingredients
+
+Some ingredients are less obvious and may require checking food labels.
+
+Examples include:
+
+- Gelatin: Usually produced from animal collagen.
+- Carmine: A red pigment derived from insects.
+- Shellac: A resin produced by lac insects.
+- Casein: A milk protein.
+- Whey: A milk-derived ingredient.
+- Lard: Animal fat.
+- Tallow: Rendered animal fat.
+- Isinglass: A substance derived from fish swim bladders.
+- Lanolin: A substance obtained from sheep's wool.
+- Certain forms of vitamin D3: May be derived from sheep's wool.
+
+Not every ingredient with an unfamiliar chemical name is animal-derived. Manufacturers should be consulted when the origin is unclear.
+
+# 6. Nutritional Requirements of a Vegan Diet
+
+A well-planned vegan diet can meet human nutritional requirements. However, certain nutrients require particular attention because they are either difficult to obtain from unfortified plant foods or may have lower bioavailability.
+
+## 6.1 Protein
+
+Protein is necessary for:
+- Muscle development and repair.
+- Enzyme production.
+- Hormone synthesis.
+- Immune function.
+- Tissue maintenance.
+- Cellular growth.
+
+Plant-based protein sources include:
+- Soybeans.
+- Tofu.
+- Tempeh.
+- Lentils.
+- Chickpeas.
+- Kidney beans.
+- Peas.
+- Peanuts.
+- Pumpkin seeds.
+- Seitan.
+- Soy milk.
+
+Soy products are particularly useful because they provide substantial amounts of protein and contain all nine essential amino acids.
+
+A varied vegan diet can provide all essential amino acids. It is not necessary to combine complementary proteins at every meal, provided the overall diet contains adequate energy and a variety of protein sources.
+
+Protein requirements vary according to age, body weight, activity level, health status, and individual circumstances.
+
+## 6.2 Vitamin B12
+
+Vitamin B12 is essential for:
+- Red blood cell formation.
+- DNA synthesis.
+- Normal neurological function.
+- Healthy nerve maintenance.
+
+Vitamin B12 is naturally found primarily in animal-derived foods.
+
+Reliable vegan sources include:
+- Vitamin B12 supplements.
+- Fortified plant-based milk.
+- Fortified breakfast cereals.
+- Nutritional yeast fortified with vitamin B12.
+- Other foods specifically fortified with vitamin B12.
+
+Unfortified plant foods, fermented foods, and seaweed should not be considered reliable sources of vitamin B12.
+
+Vegans generally need a dependable B12 supplementation or fortified-food strategy.
+
+Vitamin B12 deficiency can cause anemia and neurological complications. Symptoms may include fatigue, weakness, numbness, tingling, and difficulty concentrating.
+
+## 6.3 Iron
+
+Iron is necessary for:
+- Hemoglobin production.
+- Oxygen transportation.
+- Energy metabolism.
+- Normal immune function.
+
+Plant foods contain non-heme iron.
+
+Important vegan iron sources include:
+- Lentils.
+- Chickpeas.
+- Kidney beans.
+- Soybeans.
+- Tofu.
+- Pumpkin seeds.
+- Sesame seeds.
+- Spinach.
+- Fortified cereals.
+- Quinoa.
+
+Non-heme iron is generally less readily absorbed than heme iron found in animal foods.
+
+Vitamin C can improve non-heme iron absorption.
+
+For example, eating lentils with lemon juice, tomatoes, or bell peppers can improve iron absorption.
+
+Tea and coffee consumed alongside meals may reduce iron absorption because they contain polyphenols. Separating them from iron-rich meals can be helpful, especially for people at risk of iron deficiency.
+
+## 6.4 Calcium
+
+Calcium is important for:
+- Bone development.
+- Bone strength.
+- Muscle contraction.
+- Nerve signaling.
+- Blood clotting.
+
+Vegan calcium sources include:
+- Calcium-fortified plant milk.
+- Calcium-set tofu.
+- Sesame seeds.
+- Tahini.
+- Kale.
+- Bok choy.
+- Certain fortified foods.
+- Some low-oxalate leafy vegetables.
+
+Not all plant foods provide equally absorbable calcium.
+
+For example, spinach contains calcium but also has high oxalate levels, which reduce calcium absorption.
+
+Calcium-set tofu and fortified soy milk can be particularly useful sources.
+
+Adequate calcium intake should be combined with sufficient vitamin D and appropriate physical activity to support bone health.
+
+## 6.5 Vitamin D
 
-Vegan cuisine and foods
-Vegan cuisine is a style of cooking defined by the inclusion of grains, legumes, nuts, vegetables, fruits, meat alternatives (including tofu, tempeh, and seitan), vegan cheese, and plant milks and by the exclusion of animal-based dairy, eggs, animal-based meat and animal tissue products (such as gelatin or animal-derived rennet), and insect-based honey. Vegan cuisine differs from vegetarian cuisine, which often includes honey, dairy, and eggs.[120][121][122][123]
+Vitamin D supports:
+- Calcium absorption.
+- Bone health.
+- Muscle function.
+- Immune system regulation.
+
+Potential vegan sources include:
+- Fortified plant-based milk.
+- Fortified breakfast cereals.
+- UV-exposed mushrooms.
+- Vegan vitamin D2 supplements.
+- Lichen-derived vitamin D3 supplements.
 
-Meat alternatives
-photograph of mock meats in Vienna
-Mock meats in a supermarket in Vienna
-Vegan meat alternatives are commonly sold in forms like vegetarian sausage, mince, or veggie burgers.[124] They are often made from soybeans, seitan (wheat gluten), beans, lentils, rice, mushrooms or vegetables.[125] Meat substitutes have been made in China since at least the Tang dynasty (618 to 907 common era), including mock duck made from seitan. They are much newer to Western countries.[126] Some famous Western producers of vegan meat alternatives include Impossible Foods and Beyond Meat. In the late 2010s many meat producers and supermarkets also started making their own brands of vegan meat substitutes as well.[127]
+Sunlight exposure can help the body produce vitamin D, although production varies according to skin pigmentation, geographic location, clothing, season, and sun exposure.
 
-Plant milk and dairy product alternatives
+People with inadequate vitamin D levels may require supplementation under appropriate medical guidance.
 
-Soy milk
-Plant milks—such as soy milk, almond milk, cashew milk, grain milks (oat milk, flax milk and rice milk), hemp milk, and coconut milk—are used in place of cow or goat milk.[g] Soy milk provides around 7 g (1⁄4oz) of protein per cup (240 mL or 8 fl oz), compared with 8 g (2/7oz) of protein per cup of cow's milk. Almond milk is lower in dietary energy, carbohydrates, and protein.[129]
+## 6.6 Omega-3 Fatty Acids
 
-Neither plant milk nor cow milk should be used as a replacement for breast milk for babies.[130] Babies who are not breastfed may be fed commercial infant formula, normally based on cow milk or soy. The latter is known as soy-based infant formula or SBIF.[131][132]
+Omega-3 fatty acids support:
+- Cardiovascular health.
+- Brain function.
+- Cell membrane structure.
+- Normal inflammatory regulation.
 
-Butter and margarine can be replaced with alternate vegan products.[133] Vegan cheeses are made from seeds,[134] soybeans, coconut oil, tapioca,[135] and rice, among other ingredients; and can replicate the meltability of dairy cheese.[136] Nutritional yeast is also a common substitute for the taste of cheese in vegan recipes.[133] Dairy yoghurt can be replaced with plant-derived products such as soy yoghurt.[137][138] Various types of plant cream have been created to replace dairy cream, and some types of imitation whipped cream are non-dairy.
+Important omega-3 fatty acids include:
+- ALA: Alpha-linolenic acid.
+- EPA: Eicosapentaenoic acid.
+- DHA: Docosahexaenoic acid.
 
-In the 2010s and 2020s, a number of companies have genetically engineered yeast to produce cow milk proteins, whey, or fat, without the use of cows. These include Perfect Day, Novacca, Motif FoodWorks, Remilk, Final Foods, and Circe.[139]
+Vegan ALA sources include:
+- Flaxseeds.
+- Chia seeds.
+- Walnuts.
+- Hemp seeds.
+- Canola oil.
 
-Nutritional content of cows', soy, and almond milk
-Egg replacements
-Further information: Egg substitutes
-Baking powder, silken (soft) tofu, mashed potato, bananas, flaxseeds, and aquafaba from chickpeas can also be used as egg substitutes. Which one of these works depends on the egg property the replacement is meant to emulate. Scrambled tofu, for instance, replaces scrambled eggs, but tofu does not act as a binding agent for cakes like raw eggs, flaxseeds or bananas do.[133][143][144] As of 2019 in the U.S., many vegan egg substitutes were available, including products used for "scrambled" eggs, cakes, cookies, and doughnuts.[145][143][146]
+The body can convert ALA into EPA and DHA, but the conversion is limited and varies between individuals.
 
-Raw veganism
-Main article: Raw veganism
-Raw veganism, combining veganism and raw foodism, excludes all animal products and food cooked above 48 °C (118 °F). A raw vegan diet includes vegetables, fruits, nuts, grain and legume sprouts, seeds, and sea vegetables. There are many variations of the diet, including fruitarianism.[147]
+Algae-based supplements provide vegan EPA and DHA and may be considered when a direct source is desired.
 
-Animal products
-General
-While vegans broadly abstain from animal products, there are many ways in which animal products are used, and different individuals and organizations that identify with the practice of veganism may use some limited animal products based on philosophy, means or other concerns. Philosopher Gary Steiner argues that it is not possible to be entirely vegan, because animal use and products are "deeply and imperceptibly woven into the fabric of human society".[148]
+## 6.7 Zinc
 
-Animal Ingredients A to Z (2004) and Veganissimo A to Z (2013) list which ingredients might be animal-derived. The British Vegan Society's sunflower logo and PETA's bunny logo mean the product is certified vegan, which includes no animal testing. The Leaping Bunny logo signals no animal testing, but it might not be vegan.[149][150] The Vegan Society criteria for vegan certification are that the product contain no animal products, and that neither the finished item nor its ingredients have been tested on animals by, or on behalf of, the manufacturer or by anyone over whom the manufacturer has control. Its website contains a list of certified products,[151][152] as does Australia's Choose Cruelty Free (CCF).[153] The British Vegan Society will certify a product only if it is free of animal involvement as far as possible and practical, including animal testing,[151][154][155] but "recognises that it is not always possible to make a choice that avoids the use of animals",[156] an issue that was highlighted in 2016 when it became known that the UK's newly introduced £5 note contained tallow.[157][158]
+Zinc is necessary for:
+- Immune function.
+- Wound healing.
+- DNA synthesis.
+- Cell division.
+- Normal growth.
 
-photograph of farm hens in battery cages
-Modern methods of factory farming are considered highly unethical by most vegans.
-Clothing
-Many clothing products may be made of animal products such as silk, wool (including lambswool, shearling, cashmere, angora, mohair, and a number of other fine wools), fur, feathers, pearls, animal-derived dyes, leather, snakeskin, or other kinds of skin or animal product. Most leather clothing is made from cow skins. Vegans discourage the use of leather but may continue to wear leather they bought before adopting the diet on the grounds that they are not financially supporting the meat industry.[159] However, vegans try to work towards a point where they no longer own animal products.[160] Ethical vegans may wear clothing items and accessories made of non-animal-derived materials such as hemp, linen, cotton, canvas, polyester, artificial leather (pleather), rubber, and vinyl.[161]: 16  Leather alternatives can come from materials such as cork, piña (from pineapples), cactus, and mushroom leather.[162][163][164] Some vegan clothes, in particular leather alternatives, are made of petroleum-based products, which has triggered criticism because of the environmental damage involved in their production.[165]
+Vegan zinc sources include:
+- Pumpkin seeds.
+- Sesame seeds.
+- Chickpeas.
+- Lentils.
+- Tofu.
+- Oats.
+- Whole grains.
+- Nuts.
 
-Toiletries
-Further information: Testing cosmetics on animals
-photograph of vegan soap bar
-Vegan soaps can be made from olive oil. Other soap is sometimes made from tallow (animal fat).
-While dietary vegans might use animal products in toiletries, ethical veganism extends not only to matters of food but also to the use of animal products, and rejects the commodification of animals altogether.[13]: 62  Ethical vegans replace personal care products and household cleaners containing animal products with vegan products. Animal ingredients are ubiquitous because they are relatively inexpensive. After animals are slaughtered for meat, the leftovers are put through a rendering process and some of that material, particularly the fat, is used in toiletries. Vegans also avoid using sea sponges.[166]
+Phytates in some plant foods can reduce zinc absorption.
 
-Common animal-derived ingredients include tallow in soap; collagen-derived glycerine, which used as a lubricant and humectant in many haircare products, moisturizers, shaving foams, soaps and toothpastes;[167] lanolin from sheep's wool, often found in lip balm and moisturizers; stearic acid, a common ingredient in face creams, shaving foam and shampoos (like glycerine, it can be plant-derived, but is usually animal-derived); lactic acid, an alpha-hydroxy acid derived from animal milk, used in moisturizers; allantoin—from the comfrey plant or cow urine—found in shampoos, moisturizers and toothpaste;[167] and carmine from scale insects, such as the female cochineal, used in food and cosmetics to produce red and pink shades;[168][169]
+Soaking, sprouting, fermenting, and cooking legumes and grains can improve mineral bioavailability.
 
-Beauty Without Cruelty, founded as a charity in 1959, was one of the earliest manufacturers and certifiers of animal-free personal care products.[170]
+## 6.8 Iodine
 
-Hair extensions
-Ethical vegans may avoid natural hair extensions, including those made from human hair, because of concerns about human or animal exploitation involved in sourcing the hair. Synthetic hair extensions are used by some ethical vegans as an alternative, but are generally avoided by environmental vegans due to their poor biodegradability.[171]
+Iodine is essential for the production of thyroid hormones.
 
-Insect products
-Honey, silk, and other direct insect products are not considered suitable for vegans.[155][172] Exploiting the labour of bees and harvesting their energy source is seen as immoral, and commercial beekeeping operations can harm and even kill bees.[173] In addition to eating insects whole, a number of common additives are made from or by insects and therefore not vegan, e.g.: Cochineal (E120), Shellac (E904), and Beeswax (E901).[174]
+Potential vegan sources include:
+- Iodized salt.
+- Certain fortified foods.
+- Carefully selected supplements.
 
-Pet food
-Further information: Vegetarian and vegan dog diet, Plant-based cat food, Dog food § Vegetarian and vegan dog diet, Cat food § Vegetarian and vegan diet, and Cat health § Diet and nutrition
+Seaweed can contain iodine, but its iodine content varies substantially. Some varieties contain excessive amounts.
 
-Number and years of publication of studies involving dogs and cats fed vegan diets[175]
-Some vegans use plant-derived pet food to feed their pets. Motivation for this can be the impact on food animals and the environmental impact of meat-based pet food.[176][177] This is particularly true for domesticated cats and dogs, for which vegan pet food is available.[178][179][180]
+Using an appropriate quantity of iodized salt is generally a more predictable way to obtain iodine than relying on seaweed.
 
-This practice has been met with caution and criticism,[179][181] especially regarding vegan cat diets because, unlike omnivorous dogs, felids are obligate carnivores, which means they need synthetic supplements added to a plant-based diet.[182][179][181] There are concerns plant-based pet foods are not meeting nutritional guidelines. This is common among conventional pet foods too, and survey of 29 pet food manufacturers actually found plant-based pet foods to be more likely to be nutritionally sound.[183] A 2023 systematic review found no evidence of considerable effects on health; however, it was pointed out that included studies had potential issues with selection bias, were not long term, or used low sample sizes.[175]
+## 6.9 Selenium
 
-Other products and farming practices
-See also: Vegan organic agriculture
-A concern is the case of medications, which are routinely tested on animals to ensure they are effective and safe,[184] and may also contain animal ingredients, such as lactose, gelatine, or stearates.[156] There may be no alternatives to prescribed medication or these alternatives may be unsuitable, less effective, or have more adverse side effects.[156] Experimentation with laboratory animals is also used for evaluating the safety of vaccines, food additives, cosmetics, household products, workplace chemicals, and many other substances.[185] Vaccines may also be produced using animal products. E.g. most flu vaccines are manufactured using eggs.[186]
+Selenium supports:
+- Thyroid hormone metabolism.
+- Antioxidant defense.
+- Immune function.
 
-Farming of fruits and vegetables may include fertilizing the soil with animal manure – even on organic farms,[187] possibly causing a concern to vegans for ethical or environmental reasons.[188] "Vegan" (or "animal-free") farming uses plant compost only.[188]
+Vegan sources include:
+- Whole grains.
+- Legumes.
+- Sunflower seeds.
+- Mushrooms.
+- Certain nuts.
 
-Animal use
-General
-The Vegan Society opposes the use of animals for any purpose, including food, clothing, toiletries, testing, and places that use animals for entertainment.[189]
+Brazil nuts can contain very high and variable amounts of selenium. Eating large quantities regularly can lead to excessive selenium intake.
 
-Horseback riding
-The Vegan Society opposes horseback riding on the basis that it is unnecessary and exploitative. While they acknowledge that there are ways to minimize cruelty in "breaking" a horse, they believe that the fact that horses need to be broken at all shows that horses do not naturally expect to be ridden. The Vegan Society also points out that in the modern age, horseback riding is a hobby rather than a legitimate means of transportation.[190]
+# 7. Health Benefits Associated With Vegan Diets
 
-Entertainment
-The Vegan Society advocates against visiting zoos and aquariums on the belief that they exploit animals for entertainment. Some vegans may visit animal sanctuaries as an alternative.[191][192] Vegans also avoid visiting circuses that have animal performers.[193]
+A well-planned vegan diet often contains substantial amounts of dietary fiber, fruits, vegetables, legumes, and unsaturated fats.
 
-Pets
-Most vegans do not purchase pets, due to an ethical stance against pet ownership, as well as practices such as artificial insemination, separating animals from their offspring, tail docking, and wing clipping, but may adopt or rescue an animal that cannot live independently.[194][195][196] Although there is no vegan consensus on adopting exotic animals as companions, The Vegan Review says they should only be adopted from sanctuaries.[197][198]
+Research has associated appropriately planned plant-based diets with several potential health benefits.
 
-Research and guidance on health effects
-Vegan dish
-Vegan dish
-Conclusions in scientific review articles range from stating benefits, to concluding that evidence is not yet sufficient, to identifying possible health problems. One review reported moderate evidence that adhering to a vegan diet for at least 12 weeks may be effective in individuals with overweight or type 2 diabetes to induce a meaningful decrease in body weight and improve glycemia.[199] A second reported that vegetarian diets, including vegan diets, are associated with lower risk for vascular disease, obesity, dyslipidemia, hypertension, and type 2 diabetes.[200] A third concluded that a vegan diet may be effective for reducing body weight, lowering the risk of cancer, and providing a lower risk of all-cause mortality. People on a vegan diet with diabetes or cardiovascular diseases may have lower levels of disease biomarkers.[201]
+## 7.1 Cardiovascular Health
 
-A Cochrane review of randomized controlled trials found that there is "currently insufficient information to draw conclusions about the effects of vegan dietary interventions on cardiovascular disease risk factors".[202] There is inconsistent evidence for vegan diets providing an effect on metabolic syndrome.[203] A meta-analysis of prospective cohort studies concluded that vegan diets are associated with reduced risk of ischemic heart disease, but no clear association was found for cardiovascular disease and stroke.[204] There is tentative evidence of an association between vegan diets and reduced risk of cancer.[205] Vegans may be at risk of low bone mineral density.[206][207]
+Plant-based diets can support cardiovascular health through:
+- Higher dietary fiber intake.
+- Greater consumption of unsaturated fats.
+- Lower intake of dietary cholesterol.
+- Increased consumption of fruits and vegetables.
+- Reduced intake of certain saturated-fat-rich animal foods.
 
-Positions of dietetic and government associations
+Some studies have found improvements in LDL cholesterol and other cardiovascular risk markers among people following well-planned vegan diets.
 
-Healthy vegan meal composition shown using the food plate method
-The Academy of Nutrition and Dietetics and Dietitians of Canada state that properly planned vegetarian or vegan diets are appropriate for all life stages, including pregnancy and lactation.[208][209] The Australian National Health and Medical Research Council similarly believe a well-planned vegan diet is viable for any age,[210] as does the British Dietetic Association,[211] British National Health Service[212] and the Canadian Pediatric Society.[213]
+However, these outcomes depend on the overall quality of the diet.
 
-As of 2024 the German Society for Nutrition [de] (DGE) holds that for healthy adults a vegan diet can be healthful, when B12 is supplemented and the diet is well-planned so that critical nutrients are provided. Because data is lacking the DGE does not recommend for or against vegan diets for vulnerable groups like children, young people, elderly and pregnant or breastfeeding women. If individuals in these groups decide for a vegan diet, they are suggested to seek professional advice, as planning the diet in these cases is complex and irreversible consequences cannot be ruled out, when the diet is not well planned. The DGE highlights that a vegan diet is exceptionally environmental friendly and can reduce greenhouse gases by about 70–80%, while having other environmental benefits, too.[214] As of 2022, 45% of government nutritional guidelines discuss vegan meat or milk alternatives, or both.[215][216]
+A diet dominated by fried foods, refined carbohydrates, and highly processed vegan products may not provide the same benefits.
 
-Pregnancy, infants and children
-Further information: Vegan nutrition § Pregnancy, infants and children; and Nutrition and pregnancy
-The Academy of Nutrition and Dietetics consider well-planned vegetarian and vegan diets "appropriate for all stages of the life cycle, including pregnancy, lactation, infancy, childhood, adolescence, older adulthood, and for athletes."[208] The position of the Canadian Pediatric Society is that "well-planned vegetarian and vegan diets with appropriate attention to specific nutrient components can provide a healthy alternative lifestyle at all stages of fetal, infant, child and adolescent growth. It is recommended that attention should be given to nutrient intake, particularly protein, vitamins B12 and D, essential fatty acids, iron, zinc, and calcium."[213]
+## 7.2 Weight Management
 
-Nutrients and potential deficiencies
-Main article: Vegan nutrition
+Plant-based diets often contain foods with relatively low energy density and high fiber content.
 
-Granola oatmeal with soy milk. Oatmeal is a rich source of manganese and a moderate source of protein, fibre, phosphorus, and zinc.
-Vegan diets tend to be higher in dietary fibre, magnesium, folic acid, vitamin C, vitamin E, iron, and phytochemicals, and lower in dietary energy, saturated fat, cholesterol, long chain omega-3 fatty acid, vitamin D, calcium, zinc, and vitamin B12.[h] As a result of the elimination of all animal products, a poorly planned vegan diet can lead to nutritional deficiencies that counteract its beneficial effects and cause serious health issues,[206][217][218] some of which can only be prevented with fortified foods or dietary supplements.[206][208]
+Examples include:
+- Vegetables.
+- Fruits.
+- Lentils.
+- Beans.
+- Whole grains.
 
-Vitamin B12 supplementation is important because its deficiency can cause blood disorders and potentially irreversible neurological damage; this danger is also one of the most common in poorly planned non-vegan diets.[218][219][220][206] The American Academy of Nutrition and Dietetics states that special attention may be necessary to ensure that a vegan diet provides adequate amounts of vitamin B12, long chain omega-3 fatty acids, vitamin D, calcium, iodine, iron, and zinc. It also states that concern that vegans and vegan athletes may not consume an adequate amount and quality of protein is unsubstantiated.[221]
+Fiber helps promote fullness and can support appetite regulation.
 
-These nutrients are available in plant foods, with the exception of vitamin B12, which can be obtained only from B12-fortified vegan foods or supplements. Vitamin B12 deficiency occurs in up to 80% of all vegans in some Asian countries.[222] Iodine may also require supplementation, such as using iodized salt.[221][223]
+Some individuals experience weight loss after adopting a whole-food plant-based diet.
 
-Philosophy
-Ethical veganism
-Part of a series on
-Animal rights
-Animal rights symbol
-Overview
-Concepts
-Issues
-Movement
-Related topics
-icon Animal rights and welfare portal
-vte
-Further information: Animal rights, Carnism, Cruelty to animals § Welfare concerns of farm animals, and Ethics of eating meat
-photograph of pigs in barn
-Pigs, as well as chickens and cattle, often have their movement restricted.
-Ethical veganism is based on opposition to speciesism, the assignment of value to individuals based on (animal) species membership alone. Divisions within animal rights theory include the utilitarian, protectionist approach, which pursues improved conditions for animals. It also pertains to the rights-based abolitionism, which seeks to end human ownership of non-humans. Abolitionists argue that protectionism serves only to make the public feel that animal use can be morally unproblematic (the "happy meat" position).[13]: 62–63  A common argument used while advocating for ethical veganism is the argument from marginal cases. The argument presents the idea that if negative rights are prescribed to human infants, cognitively and/or physically disabled humans, then by logical extension, animals should also be granted the same negative rights as no morally relevant characteristics exist between animals and marginal-case human beings.
+However, veganism does not automatically cause weight loss. Nuts, oils, fried foods, sweets, and processed vegan alternatives can be energy-dense.
 
-Donald Watson, co-founder of The Vegan Society, has said that "vegetarianism, whilst being a necessary stepping-stone between meat eating and veganism, is only a stepping stone." Of bloodsports, he has said that "to kill creatures for fun must be the very dregs" and that vivisection and animal experimentation "is probably the cruelest of all Man's attack on the rest of Creation."[224]
+Long-term weight management depends on overall energy intake, physical activity, sleep, and other lifestyle factors.
 
-Alex Hershaft, co-founder of the Farm Animal Rights Movement and Holocaust survivor, says he "was always bothered by the idea of hitting a beautiful, living, innocent animal over the head, cutting him up into pieces, then shoving the pieces into [his] mouth" and that his experiences in the Nazi Holocaust allowed him "to empathize with the conditions of animals in factory farms, auction yards, and slaughterhouses" because he "knows firsthand what it's like to be treated like a worthless object."[225] Several animal rights activists, including Isaac Bashevis Singer, Gary Yourofsky and Karen Davis, have compared the cruel treatment of animals in CAFOs and slaughterhouses to the Holocaust.[226][227][228]
+## 7.3 Blood Sugar Management
 
-Law professor Gary Francione, an abolitionist, argues that all sentient beings should have the right not to be treated as property, and that veganism must be the baseline for anyone who believes that non-humans have intrinsic moral value.[i][13]: 62  Philosopher Tom Regan, also a rights theorist, argues that animals possess value as "subjects-of-a-life", because they have beliefs, desires, memory and the ability to initiate action in pursuit of goals. The right of subjects-of-a-life not to be harmed can be overridden by other moral principles, but Regan argues that pleasure, convenience and the economic interests of farmers are not weighty enough.[230] Philosopher Peter Singer, a protectionist and utilitarian, argues that there is no moral or logical justification for failing to count animal suffering as a consequence when making decisions, and that killing animals should be rejected unless necessary for survival.[231] Despite this, he writes that "ethical thinking can be sensitive to circumstances" and that he is "not too concerned about trivial infractions".[232]
+Legumes, vegetables, and whole grains provide dietary fiber that can slow carbohydrate digestion and help moderate blood glucose responses.
 
-An argument by Bruce Friedrich, also a protectionist, holds that strict veganism harms animals because it focuses on personal purity rather than encouraging people to give up whatever animal products they can.[233] For Francione, this is similar to arguing that, because human-rights abuses can never be eliminated, we should not defend human rights in situations we control. By failing to ask a server whether something contains animal products, we reinforce that the moral rights of animals are a matter of convenience, he argues. He concludes from this that the protectionist position fails on its own consequentialist terms.[13]: 72–73 
+Research suggests that appropriately planned plant-based diets may improve certain measures of blood sugar control and insulin sensitivity.
 
-Philosopher Val Plumwood maintained that ethical veganism is "subtly human-centred", an example of what she called "human/nature dualism", because it views humanity as separate from the rest of nature. Ethical vegans want to admit non-humans into the category that deserves special protection rather than recognize the "ecological embeddedness" of all.[234] Plumwood wrote that animal food may be an "unnecessary evil" from the perspective of the consumer who "draws on the whole planet for nutritional needs"—and she strongly opposed factory farming—but for anyone relying on a much smaller ecosystem, it is very difficult or impossible to be vegan.[235]
+However, individuals with diabetes should consider portion sizes, total carbohydrate intake, medication requirements, and individualized dietary advice.
 
-Bioethicist Ben Mepham,[236] in his review of Francione and Garner's book The Animal Rights Debate: Abolition or Regulation?, concludes, "if the aim of ethics is to choose the right, or best, course of action in specific circumstances 'all things considered', it is arguable that adherence to such an absolutist agenda is simplistic and open to serious self-contradictions. Or, as Farlie puts it, with characteristic panache: 'to conclude that veganism is the "only ethical response" is to take a big leap into a very muddy pond'."[237] He cites as examples the adverse effects on animal wildlife derived from the agricultural practices necessary to sustain most vegan diets and the ethical contradiction of favoring the welfare of domesticated animals but not that of wild animals; the imbalance between the resources that are used to promote the welfare of animals as opposed to those destined to alleviate the suffering of the approximately one billion human beings who undergo malnutrition, abuse and exploitation; the focus on attitudes and conditions in Western developed countries, leaving out the rights and interests of societies whose economy, culture and, in some cases, survival rely on a symbiotic relationship with animals.[237]
+## 7.4 Digestive Health
 
-David Pearce, a transhumanist philosopher, has argued that humanity has a "hedonistic imperative" not merely to avoid cruelty to animals caused by humans but also to redesign the global ecosystem such that wild animal suffering in nature ceases to exist.[238] In pursuit of abolishing suffering, Pearce promotes predation elimination among animals and the "cross-species global analogue of the welfare state". Fertility regulation could maintain herbivore populations at sustainable levels, "a more civilised and compassionate policy option than famine, predation, and disease".[239] The increasing number of vegans and vegetarians in the transhumanism movement has been attributed in part to Pearce's influence.[240]
+Fiber supports digestive health by:
+- Increasing stool bulk.
+- Supporting regular bowel movements.
+- Feeding beneficial gut microorganisms.
+- Supporting a healthy intestinal environment.
 
-A growing political philosophy that incorporates veganism as part of its revolutionary praxis is veganarchism, which seeks "total abolition" or "total liberation" for all animals, including humans. Veganarchists identify the state as unnecessary and harmful to animals, both human and non-human, and advocate for the adoption of veganism in a stateless society. The term was popularized in 1995 by Brian A. Dominick's pamphlet Animal Liberation and Social Revolution, described as "a vegan perspective on anarchism or an anarchist perspective on veganism".[241]
+Legumes, fruits, vegetables, and whole grains are important sources of fiber.
 
-Direct action is a common practice among veganarchists (and anarchists generally) with groups like the Animal Liberation Front (ALF), the Animal Rights Militia (ARM), the Justice Department (JD) and Revolutionary Cells – Animal Liberation Brigade (RCALB) often engaging in such activities, sometimes criminally, to further their goals.[242] Steven Best, animal rights activist and professor of philosophy at the University of Texas at El Paso, advocates this approach, and has been critical of vegan activists like Francione for supporting animal liberation but not total liberation, which would include not only opposition to "the property status of animals" but also "a serious critique of capitalism, the state, property relations, and commodification dynamics in general." In particular, he criticizes the focus on the simplistic and apolitical "Go Vegan" message directed mainly at wealthy Western audiences, while ignoring people of colour, the working class and the poor, especially in the developing world, stating that "for every person who becomes vegan, a thousand flesh eaters arise in China, India and Indonesia." The "faith in the singular efficacy of conjectural education and moral persuasion," Best writes, is no substitute for "direct action, mass confrontation, civil disobedience, alliance politics, and struggle for radical change."[243] Donald Watson has said he "respects the people enormously who do it, believing that it's the most direct and quick way to achieve their ends."[224] Sociologist David Nibert of Wittenberg University posits that any movement towards global justice would necessitate not only the abolition of animal exploitation, particularly as a food source for humans, but also transitioning towards a socioeconomic alternative to the capitalist system, both of which dovetail into what he calls the animal–industrial complex.[244][245]
+Increasing fiber intake too quickly may cause gas, bloating, or abdominal discomfort.
 
-Some vegans also embrace the philosophy of anti-natalism, as they see the two as complementary in terms of "harm reduction" to animals and the environment.[246]
+A gradual increase in fiber and adequate fluid intake can help the digestive system adapt.
 
-Vegan social psychologist Melanie Joy described the ideology in which people support the use and consumption of animal products as carnism,[247] as a sort of opposite to veganism.[248]
+## 7.5 Blood Pressure
 
-Exploitation concerns
-Further information: Animal slaughter § Effects on livestock workers
-The Vegan Society has written, "by extension, [veganism] promotes the development and use of animal-free alternatives for the benefit of humans."[249] Many ethical vegans and vegan organizations cite the poor working conditions of slaughterhouse workers as a reason to reject animal products.[250] The first vegan activist, Donald Watson, has asked, "If these butchers and vivisectors weren't there, could we perform the acts that they are doing? And, if we couldn't, we have no right to expect them to do it on our behalf. Full stop! That simply compounds the issue. It means that we're not just exploiting animals; we're exploiting human beings."[224]
+A diet rich in vegetables, fruits, legumes, and whole grains can contribute to healthy blood pressure.
 
-Environmental veganism
-Further information: Environmental vegetarianism, Environmental impact of meat production, and Vegan organic gardening
+Potassium-rich foods, lower sodium intake, appropriate body weight, and physical activity can also support blood pressure management.
 
-The amount of globally needed agricultural land would be reduced by three-quarters if the entire population adopted a vegan diet.[251]
-Environmental vegans focus on conservation, rejecting the use of animal products on the premise that fishing, hunting, trapping and farming, particularly factory farming, are environmentally unsustainable. According to a 2006 United Nations Food and Agriculture Organization report, Livestock's Long Shadow, around 26% of the planet's terrestrial surface is devoted to livestock grazing.[252] The report also concluded that livestock farming (mostly of cows, chickens and pigs) affects the air, land, soil, water, biodiversity and climate change.[253] Livestock consumed 1,174 million tonnes of food in 2002—including 7.6 million tonnes of fishmeal and 670 million tonnes of cereals, one-third of the global cereal harvest.[254] Paul Watson of the Sea Shepherd Conservation Society called pigs and chicken "major aquatic predators", because livestock eat 40 percent of the fish that are caught.[16] A 2010 UN report, Assessing the Environmental Impacts of Consumption and Production, argued that animal products "in general require more resources and cause higher emissions than plant-based alternatives".[255]: 80  It proposed a move away from animal products to reduce environmental damage.[j][256]
+Vegan diets are not automatically low in sodium. Packaged foods, sauces, instant meals, and processed meat substitutes may contain substantial salt.
 
+# 8. Potential Risks and Nutritional Challenges
 
-Reduction of one person's carbon footprint for various actions. A plant-based diet in this study referred to a lacto-ovo vegetarian diet. A vegan diet would be given a value of about 1 on this graph.[257]
-A 2015 study determined that significant biodiversity loss can be attributed to the growing demand for meat, a significant driver of deforestation and habitat destruction, with species-rich habitats converted to agriculture for livestock production.[258][259][260] A 2017 World Wildlife Fund study found that 60% of biodiversity loss can be attributed to the vast scale of feed crop cultivation needed to rear tens of billions of farm animals, which puts enormous strain on natural resources, resulting in extensive loss of lands and species.[261] In 2017, 15,364 world scientists signed a warning to humanity calling for, among other things, "promoting dietary shifts towards mostly plant-based foods".[262]
+Veganism is not inherently nutritionally inadequate, but poorly planned vegan diets can lead to nutrient deficiencies.
 
-A 2018 study found that global adoption of plant-exclusive diets would reduce agricultural land use by 76% (3.1 billion hectares, an area the size of Africa) and cut total global greenhouse gas emissions by 28%. Half of this emissions reduction came from avoided emissions from animal production including methane and nitrous oxide, and half from trees re-growing on abandoned farmlands that remove carbon dioxide from the air.[263][251] The authors conclude that avoiding meat and dairy is the "single biggest way" to reduce one's impact on Earth.[264]
+Important challenges include:
 
-The 2019 IPBES Global Assessment Report on Biodiversity and Ecosystem Services found that industrial agriculture and overfishing are the primary drivers of the extinction crisis, with the meat and dairy industries having a substantial impact.[265][266] On 8 August 2019, the IPCC released a summary of the 2019 special report which asserted that a shift towards plant-exclusive diets would help to mitigate and adapt to climate change.[267]
+1. Vitamin B12 deficiency due to inadequate supplementation or fortified food intake.
+2. Iron deficiency, particularly among individuals with increased iron requirements.
+3. Calcium inadequacy when fortified foods and calcium-rich vegetables are insufficient.
+4. Vitamin D deficiency due to limited sunlight exposure or insufficient dietary sources.
+5. Inadequate iodine intake.
+6. Low zinc intake or reduced zinc absorption.
+7. Insufficient omega-3 fatty acid intake.
+8. Inadequate protein or total calorie intake.
 
-A 2022 study found that for high-income nations alone 100 billion tons of carbon dioxide could be removed from the air by the end of the century through a shift to plant-exclusive diets and re-wilding of farmlands. The researchers coined the term double climate dividend to describe the effect that re-wilding after a diet shift can have.[268][269] But they note: "We don't have to be purist about this, even just cutting animal intake would be helpful. If half of the public in richer regions cut half the animal products in their diets, you're still talking about a massive opportunity in environmental outcomes and public health".[270]
+Some individuals may experience digestive discomfort when they suddenly increase their consumption of beans, lentils, and high-fiber vegetables.
 
-A 2023 study published in Nature Food found that a vegan diet vastly decreases the impact on the environment from food production, such as reducing emissions, water pollution and land use by 75%, reducing the destruction of wildlife by 66% and the usage of water by 54%.[271]
+People with gastrointestinal disorders may need individualized adjustments.
 
-Dietary veganism
-Some people follow a vegan diet but not other aspects of veganism. Dietary veganism is limited to following a plant-exclusive diet.[272][273][274] Dietary veganism is in contrast to ethical veganism which is defined as a philosophical belief that is a protected characteristic under the UK's Equality Act 2010.[275] Authors like Richard Twine and Breeze Harper argue that dietary veganism cannot be called veganism, as veganism is more than a diet.[276][277] Gary L. Francione has argued that the promotion of "dietary veganism" lacks the moral imperative expressed by Leslie J. Cross, an early and influential vice-president of The Vegan Society, who said in 1949 that veganism was "the abolition of the exploitation of animals by man".[278]
+Pregnant women, breastfeeding women, children, older adults, and people with medical conditions require additional attention to nutritional adequacy.
 
-The Vegan Society of Canada have criticized dietary veganism stating, "since veganism is not a list of ingredients there is also no such thing as a dietary vegan. Veganism cannot be split into sub-components; this is a case where the whole is greater than the sum of its parts".[279] Others have suggested that the arguments for dietary veganism can be extended to support ethical veganism.[280]
+A registered dietitian can help plan a nutritionally complete vegan diet for individuals with specific medical or nutritional needs.
 
-Feminist veganism
-See also: Vegetarian ecofeminism
-Pioneers
-One leading activist and scholar of feminist animal rights is Carol J. Adams. Her premier work, The Sexual Politics of Meat: A Feminist-Vegetarian Critical Theory (1990), noted the relationship between feminism and meat consumption. Since its release, Adams has published several other works, including essays, books, and keynote addresses. In one of her speeches, "Why feminist-vegan now?"[281]—adapted from her original address at the "Minding Animals" conference in Newcastle, Australia (2009)—she said, "the idea that there was a connection between feminism and vegetarianism came to [her] in October 1974". Other authors have echoed Adams's ideas and expanded on them. Feminist scholar Angella Duvnjak wrote in "Joining the Dots: Some Reflections on Feminist-Vegan Political Practice and Choice" (2011) that she was met with opposition when she pointed out the connection between feminist and vegan ideals, even though the connection seemed more than obvious to her and other scholars.[282]
+# 9. Veganism and Environmental Sustainability
 
-Animal and human abuse parallels
-One of the central concepts that animates feminist veganism is the idea that there is a connection between the oppression of women and the oppression of animals. For example, Marjorie Spiegal compared the consumption or servitude of animals for human gain to slavery.[282] This connection is further mirrored by feminist vegan writers like Carrie Hamilton, who wrote that violent "rapists sometimes exhibit behavior that seems to be patterned on the mutilation of animals", suggesting there is a parallel between rape and animal cruelty.[283]
+Food production affects the environment through land use, water consumption, greenhouse gas emissions, biodiversity loss, and pollution.
 
-Capitalism and feminist veganism
-Feminist veganism also relates to feminist thought through the common critique of the capitalist means of production. In an interview, Carol J. Adams highlighted "meat eating as the ultimate capitalist product, because it takes so much to make the product, it uses up so many resources".[284] This extensive use of resources for meat production is discouraged in favor of using that productive capacity for other food products that have a less detrimental impact on the environment.
+Animal agriculture contributes to environmental pressures through several mechanisms.
 
-Religious veganism
-Further information: Religion and vegetarianism
-Streams within a number of religious traditions encourage veganism, sometimes on ethical or environmental grounds. Scholars have especially noted the growth in the 21st century of Jewish veganism,[285] as well as Jain veganism.[286] Some religious interpretations, such as Christian vegetarianism,[287] Hindu vegetarianism,[288] and Buddhist vegetarianism,[289] also recommend or mandate a vegan diet. Donald Watson argued,[224]
+## 9.1 Greenhouse Gas Emissions
 
-If Jesus were alive today, he'd be an itinerant vegan propagandist instead of an itinerant preacher of those days, spreading the message of compassion, which, as I see it, is the only useful part of what religion has to offer and, sad as it seems, I doubt if we have to enroll our priest as a member of the Vegan Society.
+Livestock production contributes to greenhouse gas emissions.
 
-Black veganism
-Main article: Black veganism
-In the U.S., Black veganism is a social and political philosophy as well as a diet.[290] It connects the use of nonhuman animals with other social justice concerns such as racism, and with the lasting effects of slavery, such as the subsistence diets of enslaved people enduring as familial and cultural food traditions.[290][291][292] Dietary changes caused by the Great Migration also meant former farmers, who had previously been able to grow or forage vegetables, became reliant on processed foods.[293][292]
+Important gases include:
+- Methane.
+- Nitrous oxide.
+- Carbon dioxide.
 
-According to Oakland activist AshEL Eldridge, the movement is about the Black community reclaiming its food sovereignty and "decolonizing" Black Americans' diet.[294] According to Shah, the area where most vegans of colour feel the greatest rift with mainstream veganism is in its failure to recognize the intersectionality with other social justice issues, such as food access.[293]
+Ruminant animals, such as cattle and sheep, produce methane through enteric fermentation.
 
-Politics and activism
-See also: Plant-based diet § Politics, and Animal rights movement
+Nitrous oxide can be released from manure management and agricultural soils.
 
-Participant of the Animal Liberation March in Warsaw encouraging veganism, 2022
+Carbon dioxide emissions are associated with energy consumption, transportation, land-use changes, and agricultural production.
 
-Vegan activism sticker in Madrid: My body is not food
-In 2021, vegan climate activist Greta Thunberg called for more vegan food production and consumption worldwide.[295] Political parties such as Tierschutzpartei in Germany and PACMA in Spain have pro-vegan agendas. They cooperate via Animal Politics EU.[296] In the European Union, meat producers and vegans debate whether vegan food products should be allowed to use terms like "sausages" or "burgers".[297] The EU bans labeling vegan products with dairy-related words like "almond milk", a rule instated in 2017.[298] As of 2019, six countries in Europe apply higher value-added tax (VAT) rates to vegan plant milk than to cow milk, which pro-vegan activists have called discrimination.[299]
+Plant-based diets generally have lower greenhouse gas emissions than diets containing large amounts of animal products, although the environmental impact varies by food, production method, and region.
 
-Demographics
-One out of 10 Americans over 18 consider themselves vegan or vegetarian as of January 2022.[300] A study comparing personality traits of vegans, vegetarians and carnists found that vegans were higher in openness and agreeableness than carnists.[301]
+## 9.2 Land Use
 
-Prejudice against vegans
-This section is an excerpt from Vegaphobia.edit
-Vegaphobia, vegephobia, or veganophobia is an aversion to, or dislike of, vegetarians and vegans.[302][303][304] The term first appeared in the 2010s, coinciding with the rise in veganism in the late 2010s.[305][306] Several studies have found an incidence of vegaphobic sentiments in the general population.[307][308][309] Positive feelings regarding vegetarians and vegans also exist. Because of their diet, others may perceive them as more virtuous or principled.[310]
+Animal agriculture requires land for:
+- Grazing livestock.
+- Growing animal feed.
+- Producing fodder.
+- Constructing agricultural infrastructure.
 
-Rights
-In some countries, vegans have some rights to meals and legal protections against discrimination.
+Growing crops for direct human consumption can often provide food using less land than growing crops that are subsequently fed to livestock.
 
-In the United Kingdom, an employment tribunal ruled in 2020 that the Equality Act 2010 protects "ethical veganism", a belief it defined as veganism that extends beyond diet to all areas of life and is motivated by a concern for animals.[311][312] For example, prisoners who are vegan must be given a vegan meal with enough nutrients to sustain a healthy life and should also be given appropriate clothing, toiletries etc., and not expected to do work violating their vegan beliefs.[313]
-In Portugal, starting in 2017, public administration canteens and cafeterias such as schools, prisons and social services must offer at least one vegan option at every meal.[314]
-In Ontario, a province of Canada, veganism was ruled to not be a protected belief in 2023.[315] This follows earlier analyses[316] that ethical veganism became protected under the Ontario Human Rights Code, following a 2015 update to legal guidance by the Ontario Human Rights Commission. The earlier position was guidance and for a judge or tribunal to decide on a case-by-case basis.[317]
-The German police sometimes provides on-duty staff with food. After not being provided a vegan option in this context, a vegan employee has been granted an additional food allowance.[318]
-Symbols
-photograph of circle-A and circle-V graffiti on wall
-Vegan graffiti showing an enclosed V below a circle A in Lisbon, Portugal
-Main article: Vegetarian and vegan symbolism
-Multiple symbols have been developed to represent veganism. Several are used on consumer packaging, including the Vegan Society trademark[151] and the Vegan Action logo,[149] to indicate products without animal-derived ingredients.[319][320] Various symbols may also be used by members of the vegan community to represent their identity and in the course of animal rights activism,[citation needed ] such as a vegan flag.[321]
+However, some grazing lands are unsuitable for crop cultivation, and land-use comparisons depend on local conditions.
 
-Media depictions
-Veganism is often misrepresented in media. Some argue that veganism has been dismissed in news media,[322] or that clickbait culture often portrays feminists and vegans as "irrational extremists".[323] This is because in Western societies meat-based diets are the norm", with those who avoid meat still representing "a small minority",[324][325] more women than men as vegan and vegetarian, and women being "under-represented in the mass media", the latter influencing more to be vegetarians.[326] Others have noted those who are vegetarian and vegan are met with "acceptance, tolerance, or hostility" after they divulge they are vegetarian or vegan.[327] There are a number of vegan stereotypes, including claims they hate carnists, are always hungry, weak, angry, or moralistic.[328] The hatred of vegans has been termed as vegaphobia by some individuals. In 2019, Farhad Manjoo stated that "preachy vegans are something of a myth" and argued that in pop culture, and generally, it is "still widely acceptable to make fun of vegans."[329]
+## 9.3 Water Consumption
 
-Literature
-Often vegan or vegetarian characters are portrayed as fringe characters, although other novels cast them as protagonists or encourage people to become vegetarians or vegans.[330][331] Some have argued that there are more vegan cookbooks than "vegan literature".[332] There are also books that introduce "vegan identity to children",[333] or encourage people to "write for" animals.[334] Bruce Banner in Ultimate Wolverine vs. Hulk,[335] as well as Karolina Dean in Runaways, who is also known as Lucy in the Sky or L.S.D., are vegans. The latter is a lesbian, a vegan, and "an ardent animal lover ... committed to a life completely free of meat and dairy."[335][336]
+Agriculture uses water for irrigation, livestock drinking water, cleaning, and food processing.
 
-TV shows
-Jessica Cruz / Green Lantern, a lead character in the animated series DC Super Hero Girls, is not only pacifist but also a vegan and environmentalist,[337][338] resulting in her becoming friends with Pam Isley. She often professes her commitment to the environment and plant-exclusive meals.[339][340]
+Animal products can have significant water footprints because water is used to grow feed crops and maintain livestock.
 
-The series City of Ghosts featured a chef, Sonya, who runs a vegan cafe in Leimert Park, Los Angeles.[341][342] Draculaura in Monster High has also been called "one of the very few outspoken vegan cartoon characters out there".[343]
+However, water footprints vary substantially between foods and production systems.
 
-Social media
-By the 2010s, social media sites like Instagram became prominent in the promotion of veganism, more than a fad, with people trying to "change the world by being vegan" as stated by various media outlets.[344][345][346]
+The distinction between green water, blue water, and grey water is important when comparing water-use figures.
 
-Economics
-See also: Economic vegetarianism and Food vs. feed
-The U.S. market for vegan food was valued at $3.9 billion in 2017 and at $8.1 billion in 2023.[347] In 2025, U.S. retail sales of plant-based foods totaled approximately $7.9 billion. Plant-based milk was the largest category, with $2.7 billion in sales, accounting for more than one-third of the plant-based food market and about 13% of total retail milk dollar sales. Plant-based milk also had the highest household penetration among the major plant-based categories, with 38% of U.S. households purchasing it during the year. Plant-based meat and seafood was the second-largest category, with approximately $1.0 billion in retail sales.[348][349] Within the plant-based milk category, almond milk accounted for 49% of U.S. unit sales in 2025, followed by oat milk at 21%, soy milk at 8%, and coconut milk at 7%.[348]
+## 9.4 Biodiversity
 
-Vegan veto vote
-The vegan veto vote happens when a mixed group of non-vegan and vegans dine out together and the vegans in the group veto restaurants with few vegan options and steer the group to a restaurant with many vegan menu items. Restaurants report that adding more vegan items increases their business. Journalist Avery Yale Kamila reported that Maine restaurants were using the vegan veto vote to fill restaurant seats in the slow winter months.[350] The vegan veto vote has been recognized by market researchers since 2007.[351] Industry magazine QSR reported: "As customers demand more complex menus, healthier options, and increased convenience, brands have to work harder to eliminate possible veto votes."[352] The Vegetarian Resource Group reported in 2003 that 50 restaurant owners at that year's National Restaurant Association Show mentioned the vegan veto vote affecting their businesses.[353]
+Agricultural expansion can contribute to:
+- Deforestation.
+- Habitat destruction.
+- Soil degradation.
+- Biodiversity loss.
+- Ecosystem disruption.
 
-Potential economic impact
-According to a 2016 study, if everyone in the U.S. switched to a vegan diet, the country would save $208.2 billion in direct health-care savings, $40.5 billion in indirect health-care savings, $40.5 billion in environmental savings, and $289.1 billion in total savings by 2050. The study also found that if everybody in the world switched to a vegan diet, the global economy would save $684.4 billion in direct health-care savings, $382.6 billion in indirect health-care savings, $569.5 billion in environmental savings, and $1.63 trillion in total savings by 2050.[354]
+Reducing demand for land-intensive animal products can help reduce some of these pressures.
 
-See also
-icon	Food portal
-	Drink portal
-icon	Medicine portal
-Ahimsa
-Ahimsa in Jainism
-Diet in Hinduism
-al-Ma'arri
-Animal rights movement
-Abolitionist veganism
-List of animal rights advocates
-Bibliography of veganism and vegetarianism
-Buddhist ethics
-Buddhist cuisine and vegetarianism
-Engaged Buddhism
-Sentient beings
-Carnism
-History of vegetarianism
-List of diets
-List of vegan media
-List of vegetarian and vegan organizations
-Organic food
-Raw veganism
-Sustainable food system
-Vegan nutrition
-Vegan school meal
-Vegetarian and vegan symbolism
-Women and vegetarianism and veganism advocacy
-Notes
- Other common but less frequent pronunciations recorded by the Merriam-Webster Online Dictionary and the Random House Dictionary are /ˈveɪɡən/ VAY-gən and /ˈvɛdʒən/ VEJ-ən.[1][2] The word was coined in Britain by Dorothy Morgan and Donald Watson,[3][4] who preferred the pronunciation /ˈviːɡən/ VEE-gən, and the 1997 edition of the Random House Dictionary reported that this pronunciation was considered "especially British" and that /ˈvɛdʒən/ VEJ-ən was the most frequent and only other common American pronunciation.[5]
- "[Al-Maʿarri's] diet was extremely frugal, consisting chiefly of lentils, with figs for sweet; and, very unusually for a Muslim, he was not only a vegetarian, but a vegan who abstained from meat, fish, dairy products, eggs, and honey, because he did not want to kill or hurt animals, or deprive them of their food."[33]
- Gary Francione (The Animal Rights Debate, 2010): "Although veganism may represent a matter of diet or lifestyle for some, ethical veganism is a profound moral and political commitment to abolition on the individual level and extends not only to matters of food but also to the wearing or using of animal products."[13]: 62 
-This terminology is controversial within the vegan community. While some vegan leaders, such as Karen Dawn, endorse efforts to avoid animal consumption for any reason; others, including Francione, believe that veganism must be part of a holistic ethical and political movement in order to support animal liberation. Accordingly, the latter group rejects the label "dietary vegan", referring instead to "strict vegetarians", "pure vegetarians", or followers of a plant-based diet.[14]
- Brenda Davis, Vesanto Melina (Becoming Vegan, 2013): "There are degrees of veganism. A pure vegetarian or dietary vegan is someone who consumes a vegan diet but doesn't lead a vegan lifestyle. Pure vegetarians may use animal products, support the use of animals in research, wear leather clothing, or have no objection to the exploitation of animals for entertainment. They are mostly motivated by personal health concerns rather than by ethical objections. Some may adopt a more vegan lifestyle as they are exposed to vegan philosophy."[18]
-Laura H. Kahn, Michael S. Bruner ("Politics on Your Plate", 2012): "A vegetarian is a person who abstains from eating NHA [non-human animal] flesh of any kind. A vegan goes further, abstaining from eating anything made from NHA. Thus, a vegan does not consume eggs and dairy foods. Going beyond dietary veganism, 'lifestyle' vegans also refrain from using leather, wool or any NHA-derived ingredient."[19]
-Vegetarian and vegan diets may be referred to as plant-based and vegan diets as entirely plant-based or plant-exclusive.[20]
- In 1838 William Alcott, Amos's cousin, published Vegetable Diet: As Sanctioned by Medical Men and By Experience in All Ages (1838).[45] The word vegetarian appears in the second edition but not the first.
- Mahatma Gandhi, address to the Vegetarian Society, 20 November 1931: "I feel especially honoured to find on my right, Mr. Henry Salt. It was Mr. Salt's book 'A Plea for Vegetarianism', which showed me why apart from a hereditary habit, and apart from my adherence to a vow administered to me by my mother, it was right to be a vegetarian. He showed me why it was a moral duty incumbent on vegetarians not to live upon fellow-animals. It is, therefore, a matter of additional pleasure to me that I find Mr. Salt in our midst."[47]
- Plant-milk brands include Dean Foods' Silk soy milk and almond milk; Blue Diamond's Almond Breeze, Taste the Dream's Almond Dream, and Rice Dream; and Plamil Foods' Organic Soya and Alpro's Soya. Vegan ice-creams include Swedish Glace, Food Heaven, Tofutti, Turtle Mountain's So Delicious and Luna & Larry's Coconut Bliss.[128]
- Winston J. Craig (The American Journal of Clinical Nutrition, 2009): "Vegan diets are usually higher in dietary fiber, magnesium, folic acid, vitamins C and E, iron, and phytochemicals, and they tend to be lower in calories, saturated fat and cholesterol, long-chain n–3 (omega-3) fatty acids, vitamin D, calcium, zinc, and vitamin B-12. ... A vegan diet appears to be useful for increasing the intake of protective nutrients and phytochemicals and for minimizing the intake of dietary factors implicated in several chronic diseases."[206]
- Gary Francione (2009): "We all believe it's wrong to inflict unnecessary suffering and death on animals. ... So now the next question becomes 'what do we mean by necessity?' Well, whatever it means, whatever abstract meaning it has, if it has any meaning whatsoever, its minimal meaning has to be that it's wrong to inflict suffering and death on animals for reasons of pleasure, amusement or convenience ... Problem is 99.9999999 percent of our animal use can only be justified by reasons of pleasure, amusement or convenience."[229]
- United Nations Environment Programme (2010): "Impacts from agriculture are expected to increase substantially due to population growth, increasing consumption of animal products. Unlike fossil fuels, it is difficult to look for alternatives: people have to eat. A substantial reduction of impacts would only be possible with a substantial worldwide diet change, away from animal products."[255]: 82 
+Nevertheless, plant agriculture also affects biodiversity through monocultures, pesticides, fertilizers, and habitat conversion.
+
+Sustainable farming practices remain important regardless of dietary preference.
+
+# 10. Animal Ethics and Welfare
+
+Animal ethics is one of the central motivations behind veganism.
+
+Many vegans believe that animals are sentient beings capable of experiencing pain, distress, and other forms of suffering.
+
+They argue that animals should not be treated merely as commodities or production resources.
+
+## 10.1 Factory Farming
+
+Factory farming refers to intensive systems of animal production designed to produce meat, milk, and eggs efficiently.
+
+Common concerns include:
+- Restricted movement.
+- High stocking densities.
+- Selective breeding for productivity.
+- Separation of animals from offspring.
+- Painful procedures in certain production systems.
+- Transportation and slaughter conditions.
+
+Animal welfare standards differ between countries, industries, and individual farms.
+
+## 10.2 Dairy Industry
+
+Dairy production involves the reproductive cycle of female mammals.
+
+Milk production requires animals to give birth and lactate.
+
+Ethical concerns often include:
+- Artificial insemination.
+- Separation of calves from mothers.
+- Management of male calves.
+- Repeated pregnancies.
+- Treatment of animals after milk production declines.
+
+Practices vary between dairy farms and countries, but these concerns are among the reasons some people choose plant-based milk.
+
+## 10.3 Egg Industry
+
+Egg production raises questions about the treatment of laying hens.
+
+Common ethical concerns include:
+- Housing conditions.
+- Space restrictions.
+- Selective breeding.
+- Male chick management.
+- Treatment of hens when egg production declines.
+
+Free-range and cage-free systems may offer different housing conditions, but they do not eliminate every animal-welfare concern.
+
+# 11. Veganism in India
+
+India has a long history of vegetarian food traditions, making several aspects of vegan eating familiar.
+
+Traditional Indian cuisine contains numerous naturally vegan dishes.
+
+Examples include:
+- Dal.
+- Chana masala.
+- Rajma.
+- Vegetable pulao.
+- Sambar.
+- Rasam.
+- Chole.
+- Aloo gobi.
+- Bhindi masala.
+- Baingan bharta.
+- Vegetable khichdi prepared without ghee.
+- Idli.
+- Plain dosa.
+- Poha.
+- Upma.
+- Thepla prepared without dairy ingredients.
+
+However, traditional vegetarian Indian food frequently contains dairy.
+
+Common non-vegan ingredients include:
+- Ghee.
+- Butter.
+- Milk.
+- Curd.
+- Paneer.
+- Cream.
+- Khoya.
+- Milk powder.
+
+Even apparently plant-based restaurant dishes may contain ghee or butter.
+
+When ordering food, it is useful to specifically request preparation without milk, butter, ghee, cream, paneer, or other dairy ingredients.
+
+## 11.1 Common Indian Vegan Protein Sources
+
+India offers many affordable plant-based protein options.
+
+Examples include:
+
+- Moong dal.
+- Masoor dal.
+- Chana dal.
+- Toor dal.
+- Rajma.
+- Kala chana.
+- Soy chunks.
+- Tofu.
+- Peanuts.
+- Sprouted moong.
+- Chickpeas.
+- Peas.
+- Sattu.
+
+Soy chunks and tofu are particularly useful for increasing protein intake.
+
+## 11.2 Traditional Indian Foods That Can Be Made Vegan
+
+Many popular dishes can be prepared using simple substitutions.
+
+- Paneer butter masala can be prepared with tofu.
+- Dairy-based kheer can be prepared with soy or almond milk.
+- Curd can be replaced with unsweetened plant-based yogurt.
+- Ghee can be replaced with suitable vegetable oils.
+- Dairy-based smoothies can be prepared with fortified soy milk.
+- Traditional sweets can sometimes be made using coconut milk or plant-based alternatives.
+
+The taste and nutritional profile will vary according to the ingredients used.
+
+# 12. Vegan Alternatives to Common Animal Products
+
+The development of plant-based food technology has increased the availability of vegan alternatives.
+
+| Animal-derived product | Vegan alternative |
+|---|---|
+| Cow milk | Soy, almond, oat milk |
+| Paneer | Tofu |
+| Butter | Vegan butter or plant oils |
+| Ghee | Vegetable oils |
+| Curd | Soy or coconut yogurt |
+| Cheese | Plant-based cheese |
+| Meat | Tofu, tempeh, seitan |
+| Eggs in baking | Flaxseed or chia gel |
+| Honey | Maple syrup or date syrup |
+| Gelatin | Agar-agar |
+| Whey protein | Soy, pea, or rice protein |
+
+Not all alternatives are nutritionally equivalent to the original products.
+
+For example, almond milk usually contains considerably less protein than dairy milk or soy milk.
+
+Product labels should be checked for protein, calcium, vitamin B12, vitamin D, added sugar, and sodium.
+
+# 13. Whole-Food Plant-Based Diet Versus Processed Vegan Diet
+
+Not every vegan food is equally nutritious.
+
+A whole-food plant-based diet focuses primarily on minimally processed foods.
+
+Examples include:
+- Fresh vegetables.
+- Fruits.
+- Whole grains.
+- Beans.
+- Lentils.
+- Nuts.
+- Seeds.
+- Minimally processed soy products.
+
+A processed vegan diet may include:
+- Packaged vegan burgers.
+- Vegan sausages.
+- Processed plant-based cheese.
+- Refined snacks.
+- Sugary beverages.
+- Deep-fried foods.
+- Packaged desserts.
+
+Processed vegan foods can be convenient and may help people transition away from animal products.
+
+However, they can contain excessive sodium, saturated fat, refined carbohydrates, or added sugars.
+
+The term vegan indicates the absence of animal-derived ingredients, not necessarily superior nutritional quality.
+
+A balanced approach is to make minimally processed plant foods the foundation of the diet while using convenient vegan alternatives occasionally.
+
+# 14. Common Myths About Veganism
+
+## Myth 1: Vegans cannot get enough protein.
+
+Fact: Plant foods such as soybeans, tofu, lentils, chickpeas, beans, peas, nuts, and seeds provide protein. A varied and adequately planned vegan diet can meet protein requirements.
+
+## Myth 2: Plant protein is always incomplete.
+
+Fact: Many plant foods contain all nine essential amino acids, although the proportions vary. Eating a variety of protein-rich plant foods throughout the day can provide the essential amino acids required by the body.
+
+## Myth 3: Vegan diets are always healthy.
+
+Fact: Vegan foods can include highly processed snacks, sugary drinks, and fried products. Nutritional quality depends on food selection.
+
+## Myth 4: Humans cannot survive without dairy.
+
+Fact: Dairy is not biologically essential. Calcium, protein, and other nutrients can be obtained from appropriately selected plant foods and fortified products.
+
+## Myth 5: Vegan diets always cause weight loss.
+
+Fact: Weight changes depend on total calorie intake, physical activity, metabolism, and other factors. Vegan foods can also be calorie-dense.
+
+## Myth 6: All plant-based foods are environmentally friendly.
+
+Fact: Plant-based foods also have environmental footprints. Production methods, transportation, land use, packaging, and agricultural practices all matter.
+
+## Myth 7: Vegans do not need supplements.
+
+Fact: Vitamin B12 supplementation or reliable fortified sources are essential considerations for vegans. Other supplements may be necessary depending on individual nutritional status.
+
+## Myth 8: Eating vegan means eating only salads.
+
+Fact: Vegan diets can include traditional Indian meals, curries, rice, roti, lentils, vegetables, tofu, beans, soups, desserts, and many other dishes.
+
+# 15. How to Transition to Veganism
+
+Transitioning to veganism can be approached gradually or immediately.
+
+A gradual transition may be easier for people who are unfamiliar with plant-based foods.
+
+Suggested steps include:
+
+1. Replace dairy milk with fortified soy milk or another suitable plant milk.
+2. Introduce more lentils, beans, and chickpeas.
+3. Learn to prepare tofu and other soy-based foods.
+4. Replace ghee and butter with suitable plant oils.
+5. Read food labels carefully.
+6. Identify reliable sources of vitamin B12.
+7. Ensure adequate calcium, iron, iodine, vitamin D, zinc, and omega-3 intake.
+8. Plan meals around protein-rich foods.
+9. Explore vegan restaurant options.
+10. Build sustainable eating habits instead of relying on restrictive food rules.
+
+A successful transition should focus on nutritional adequacy, food enjoyment, affordability, and long-term sustainability.
+
+# 16. Sample Balanced Indian Vegan Meal Plan
+
+The following example illustrates how a person might structure a vegan diet using familiar Indian foods.
+
+**Breakfast**
+- Vegetable poha.
+- A serving of roasted peanuts.
+- One seasonal fruit.
+
+**Mid-morning snack**
+- Guava or orange.
+- A small handful of almonds.
+
+**Lunch**
+- Two jowar or whole-wheat rotis.
+- One bowl of dal.
+- One serving of vegetable sabzi.
+- Salad with lemon juice.
+
+**Evening snack**
+- Roasted chana.
+- Unsweetened fortified soy milk.
+
+**Dinner**
+- Tofu and vegetable stir-fry.
+- Brown rice or millet.
+- A serving of cooked vegetables.
+
+**Additional nutritional considerations**
+- Use a reliable vitamin B12 supplement or fortified-food strategy.
+- Include calcium-rich or calcium-fortified foods.
+- Include flaxseeds, chia seeds, or walnuts for ALA omega-3.
+- Use iodized salt in appropriate amounts.
+- Consider vitamin D supplementation if required.
+
+This is an illustrative meal structure, not a personalized prescription. Actual quantities should depend on an individual's age, body weight, activity level, energy requirements, and medical conditions.
+
+# 17. Veganism and Food Label Reading
+
+Food labels are an important part of maintaining a vegan lifestyle.
+
+Ingredients that may indicate animal-derived content include:
+- Milk solids.
+- Whey.
+- Casein.
+- Lactose.
+- Gelatin.
+- Albumin.
+- Carmine.
+- Honey.
+- Fish oil.
+- Collagen.
+- Shellac.
+
+However, the origin of some ingredients can vary.
+
+Examples include:
+- Vitamin D3 may come from animal or lichen sources.
+- Mono- and diglycerides may be plant- or animal-derived.
+- Glycerin may have plant, animal, or synthetic origins.
+- Some food-processing aids may not appear in the final ingredient list.
+
+When the origin of an ingredient is uncertain, contacting the manufacturer is the most reliable approach.
+
+In India, the green vegetarian symbol does not establish that a product is vegan. A vegetarian product may still contain milk, milk products, or other animal-derived ingredients.
+
+# 18. Veganism Beyond Food
+
+Veganism can extend into several areas of daily life.
+
+## Clothing
+
+Some vegans avoid:
+- Leather.
+- Fur.
+- Wool.
+- Silk.
+- Down feathers.
+- Products containing animal-derived materials.
+
+Alternatives may include:
+- Cotton.
+- Linen.
+- Hemp.
+- Recycled polyester.
+- Synthetic leather.
+- Plant-based textile materials.
+
+Different alternatives have different environmental impacts, so material selection can involve trade-offs.
+
+## Cosmetics and Personal Care
+
+Some cosmetic ingredients may be animal-derived.
+
+Examples include:
+- Beeswax.
+- Lanolin.
+- Carmine.
+- Certain collagen ingredients.
+- Some animal-derived glycerin.
+
+Consumers may look for products that are both vegan and cruelty-free.
+
+These terms are not identical:
+
+Vegan generally refers to the absence of animal-derived ingredients.
+
+Cruelty-free generally refers to the absence of animal testing under the applicable certification or brand standard.
+
+A product may be vegan without being cruelty-free, or cruelty-free without being vegan.
+
+## Household Products
+
+Some detergents, cleaning products, soaps, and other household goods may contain animal-derived ingredients or be tested on animals.
+
+Vegan consumers may choose products with transparent ingredient sourcing and suitable cruelty-free certifications.
+
+# 19. Frequently Asked Questions About Veganism
+
+**Q1. Can a vegan eat rice and wheat?**
+
+Yes. Rice, wheat, oats, and other grains are naturally plant-based and suitable for vegan diets.
+
+**Q2. Can vegans drink coffee and tea?**
+
+Yes. Coffee and tea are generally vegan when prepared without dairy milk, cream, or honey.
+
+**Q3. Can vegans eat chocolate?**
+
+Yes. Dark chocolate is often vegan, but ingredients should be checked for milk solids, whey, butterfat, and other dairy ingredients.
+
+**Q4. Is tofu healthy?**
+
+Tofu is a nutritious soy-based food that provides protein, minerals, and unsaturated fats. Its nutritional profile depends partly on how it is prepared and whether calcium salts are used during production.
+
+**Q5. Is soy safe to eat regularly?**
+
+Soy foods are generally considered safe for most people when consumed as part of a balanced diet. Individuals with soy allergies should avoid them. People with specific medical concerns should seek individualized advice.
+
+**Q6. Can children follow a vegan diet?**
+
+Children can follow appropriately planned vegan diets, but nutritional planning is particularly important during growth and development. Professional dietary guidance is recommended.
+
+**Q7. Do vegans need vitamin B12 supplements?**
+
+Most vegans need a reliable source of vitamin B12 through supplements or adequately fortified foods because ordinary unfortified plant foods are not dependable sources.
+
+**Q8. Can a vegan diet provide calcium?**
+
+Yes. Calcium-fortified plant milk, calcium-set tofu, sesame seeds, and certain low-oxalate vegetables can contribute calcium.
+
+**Q9. Is honey vegan?**
+
+Honey is an animal-derived product produced by bees and is generally excluded from vegan diets.
+
+**Q10. Is plant-based milk nutritionally equivalent to dairy milk?**
+
+Not necessarily. Fortified soy milk is often the closest plant-based alternative in protein content. Other varieties may contain much less protein. Calcium, vitamin D, and vitamin B12 fortification also varies by brand.
+
+**Q11. Can vegans build muscle?**
+
+Yes. Muscle development is possible on a vegan diet when total calorie intake, protein intake, essential amino acids, resistance training, and recovery are adequate.
+
+**Q12. Is veganism expensive?**
+
+It does not have to be. Lentils, rice, beans, seasonal vegetables, peanuts, chickpeas, and regional grains can form an affordable vegan diet. Specialty vegan cheeses, meat substitutes, and packaged products can increase costs.
+
+**Q13. Can a vegan diet help reduce cholesterol?**
+
+A well-planned vegan diet may help lower LDL cholesterol, particularly when it replaces foods high in saturated fat with fiber-rich plant foods and unsaturated fats.
+
+**Q14. Are mushrooms vegan?**
+
+Yes. Mushrooms belong to the fungal kingdom, not the animal kingdom or plant kingdom, and are generally considered suitable for vegan diets.
+
+**Q15. Are probiotics vegan?**
+
+Many probiotic microorganisms can be grown using plant-based media. However, probiotic supplements and fermented products should be checked for dairy ingredients and animal-derived processing materials.
+
+# 20. Conclusion
+
+Veganism is a lifestyle and dietary approach based on reducing the use of animal-derived products and minimizing animal exploitation.
+
+It has gained attention because of its ethical, environmental, nutritional, and social dimensions.
+
+A properly planned vegan diet can provide adequate protein, carbohydrates, fats, vitamins, minerals, and dietary fiber. It can also support cardiovascular health, digestive health, and weight management when based on nutritious whole foods.
+
+However, vegan diets require particular attention to vitamin B12, vitamin D, calcium, iron, iodine, zinc, omega-3 fatty acids, and overall calorie and protein intake.
+
+The success of veganism depends not only on avoiding animal products but also on making nutritionally informed and sustainable food choices.
+
+Ultimately, veganism is not simply about removing certain foods from a person's diet. It is about building a lifestyle that considers personal health, animal welfare, environmental responsibility, and long-term sustainability.
+
+---
+
+# 21. Glossary of Important Veganism Terms
+
+| Term | Definition |
+|---|---|
+| Veganism | Lifestyle philosophy that seeks to avoid animal exploitation |
+| Plant-based diet | Diet centered on foods obtained from plants |
+| Whole-food plant-based | Diet focused on minimally processed plant foods |
+| Ahimsa | Principle of non-violence toward living beings |
+| Legumes | Plant foods such as beans, lentils, and chickpeas |
+| Tofu | Soybean-based food produced by coagulating soy milk |
+| Tempeh | Fermented soybean product |
+| Seitan | Protein-rich food made primarily from wheat gluten |
+| Fortification | Addition of nutrients to food |
+| Bioavailability | Proportion of a nutrient that can be absorbed and utilized |
+| Phytates | Naturally occurring compounds that can reduce mineral absorption |
+| Non-heme iron | Form of iron found primarily in plant foods |
+| ALA | Plant-derived omega-3 fatty acid |
+| EPA | Long-chain omega-3 fatty acid |
+| DHA | Long-chain omega-3 fatty acid |
+| Sentience | Capacity to experience feelings or sensations |
+| Cruelty-free | Generally describes products made without animal testing |
+| Animal agriculture | Farming animals for food and other products |
+| Nutritional yeast | Deactivated yeast used as a food ingredient |
+| Fortified soy milk | Soy milk with added nutrients such as calcium and vitamin B12 |
+
+---
+
+# 22. Key Knowledge Summary
+
+The following facts summarize the major concepts discussed in this document:
+
+1. Veganism excludes animal-derived foods and seeks to minimize animal exploitation.
+2. A vegan diet includes fruits, vegetables, grains, legumes, nuts, and seeds.
+3. Vitamin B12 requires a reliable supplementation or fortification strategy.
+4. Soybeans, tofu, lentils, and chickpeas are important vegan protein sources.
+5. Calcium can be obtained from fortified plant milk, calcium-set tofu, sesame seeds, and selected vegetables.
+6. Vitamin C improves the absorption of non-heme iron.
+7. Flaxseeds, chia seeds, and walnuts provide plant-based ALA omega-3.
+8. Vegan diets may support cardiovascular health when based on nutritious plant foods.
+9. Veganism does not automatically guarantee weight loss or nutritional adequacy.
+10. Plant-based diets generally have lower environmental impacts than diets rich in animal products, although impacts vary by food and production method.
+11. India has many traditional dishes that are naturally vegan or can be made vegan through simple substitutions.
+12. Vegan and cruelty-free are two different product characteristics.
+13. Fortified soy milk is often a useful alternative to dairy milk because of its protein content.
+14. Food labels should be checked for milk derivatives, gelatin, honey, and other animal-derived ingredients.
+15. Nutritional planning is especially important for children, pregnant women, breastfeeding women, and people with specific health conditions.
+
+**End of Document.**

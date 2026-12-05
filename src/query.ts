@@ -3,21 +3,27 @@ import { buildContext } from "./buildContext"
 import { createEmbedding } from "./createEmbedding"
 import { generateReponse } from "./generateAnswer"
 import { retrieveRelevantChunks } from "./retrieveRelevantChunks"
+import { retrieveBM25chunks } from "./retrieveBM25chunks"
 
-const query = "vegan pregnancy"
+const query = "Chana masala"
 
 const embedding = await createEmbedding(query)
 
 // console.log(embedding.embeddings)
 
-const result = await retrieveRelevantChunks(embedding[0])
+//Dense search
+const Denseresult = await retrieveRelevantChunks(embedding[0])
 
 // console.log(result.points)
 
-const context = buildContext(result.points)
+//Sparse search - BM25
 
-// console.log(context)
+const BM25Result = await retrieveBM25chunks(query)
 
-const response = await generateReponse(context, query)
+// const context = buildContext(result.points)
 
-console.log(response);
+// // console.log(context)
+
+// const response = await generateReponse(context, query)
+
+// console.log(response);
