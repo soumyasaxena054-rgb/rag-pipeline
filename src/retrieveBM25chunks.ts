@@ -17,7 +17,7 @@ interface Chunk {
 const chunks: Chunk[] = []
 
 
-export async function retrieveBM25chunks(query) {
+export async function retrieveBM25chunks(query, TopKfromBM25) {
     //document loading
     const data = await loadDocs(filePath)
 
@@ -83,10 +83,12 @@ export async function retrieveBM25chunks(query) {
 
             score += (idf * (tf * (k1 + 1))) / (tf + k1 * lengthNorm)
         }
+        //returing payload and score
         return { payload, score }
     })
 
-    console.log(scoredChunks.filter((({ score }) => score > 0)).sort((a, b) => b.score - a.score).slice(0, 4));
+    //returing the non-zero top k relevant chunks with score
+    return (scoredChunks.filter((({ score }) => score > 0)).sort((a, b) => b.score - a.score).slice(0, TopKfromBM25));
 
 
 
